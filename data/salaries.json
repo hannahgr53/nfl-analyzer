@@ -3,7 +3,7 @@
   "dk",
   "fd"
  ],
- "generated": "2026-11-27T23:14:28+00:00",
+ "generated": "2026-11-28T22:01:14+00:00",
  "note": "Salaries for the next slate. DraftKings comes from its own draftables feed; FanDuel from the public FanDuel Research projections GraphQL endpoint. Captain and MVP rows are dropped \u2014 the app applies the 1.5x multiplier itself. sources.<book>.singles holds one block per single-game (Showdown/MVP) slate for that book, each with its own salary scale and its two teams.",
  "sources": {
   "dk": {
@@ -6103,12 +6103,13 @@
     }
    ],
    "slate": "11-game DraftKings slate, Sun Nov 29",
-   "slateId": 157068
+   "slateId": 157068,
+   "stale": true
   },
   "fd": {
    "book": "FanDuel",
    "cap": 60000,
-   "count": 262,
+   "count": 263,
    "def": {
     "ARI": 3100,
     "ATL": 3300,
@@ -6894,6 +6895,13 @@
      "pos": "WR",
      "salary": 4000,
      "team": "MIN"
+    },
+    {
+     "id": 38,
+     "name": "Josh Johnson",
+     "pos": "QB",
+     "salary": 6500,
+     "team": "ARI"
     },
     {
      "id": 52775,
