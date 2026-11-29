@@ -3,7 +3,7 @@
   "dk",
   "fd"
  ],
- "generated": "2026-11-28T22:01:14+00:00",
+ "generated": "2026-11-29T21:31:55+00:00",
  "note": "Salaries for the next slate. DraftKings comes from its own draftables feed; FanDuel from the public FanDuel Research projections GraphQL endpoint. Captain and MVP rows are dropped \u2014 the app applies the 1.5x multiplier itself. sources.<book>.singles holds one block per single-game (Showdown/MVP) slate for that book, each with its own salary scale and its two teams.",
  "sources": {
   "dk": {
@@ -6109,7 +6109,7 @@
   "fd": {
    "book": "FanDuel",
    "cap": 60000,
-   "count": 263,
+   "count": 265,
    "def": {
     "ARI": 3100,
     "ATL": 3300,
@@ -6306,6 +6306,13 @@
      "name": "Tahj Brooks",
      "pos": "RB",
      "salary": 4600,
+     "team": "CIN"
+    },
+    {
+     "id": 56334,
+     "name": "Mitchell Tinsley",
+     "pos": "WR",
+     "salary": 4400,
      "team": "CIN"
     },
     {
@@ -7723,6 +7730,13 @@
      "team": "NYG"
     },
     {
+     "id": 54232,
+     "name": "Pharaoh Brown",
+     "pos": "TE",
+     "salary": 4000,
+     "team": "IND"
+    },
+    {
      "id": 54348,
      "name": "Ashton Dulin",
      "pos": "WR",
@@ -8871,7 +8885,7 @@
     {
      "book": "FanDuel",
      "cap": 60000,
-     "count": 26,
+     "count": 27,
      "def": {
       "IND": 6200,
       "NYG": 6600
@@ -8920,6 +8934,13 @@
        "pos": "RB",
        "salary": 4000,
        "team": "NYG"
+      },
+      {
+       "id": 54232,
+       "name": "Pharaoh Brown",
+       "pos": "TE",
+       "salary": 1000,
+       "team": "IND"
       },
       {
        "id": 54348,
