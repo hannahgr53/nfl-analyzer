@@ -3,7 +3,7 @@
   "dk",
   "fd"
  ],
- "generated": "2026-12-04T22:19:33+00:00",
+ "generated": "2026-12-05T22:08:45+00:00",
  "note": "Salaries for the next slate. DraftKings comes from its own draftables feed; FanDuel from the public FanDuel Research projections GraphQL endpoint. Captain and MVP rows are dropped \u2014 the app applies the 1.5x multiplier itself. sources.<book>.singles holds one block per single-game (Showdown/MVP) slate for that book, each with its own salary scale and its two teams.",
  "sources": {
   "dk": {
@@ -6109,7 +6109,7 @@
   "fd": {
    "book": "FanDuel",
    "cap": 60000,
-   "count": 319,
+   "count": 321,
    "def": {
     "ARI": 3500,
     "ATL": 3000,
@@ -6576,6 +6576,13 @@
      "name": "Jared Goff",
      "pos": "QB",
      "salary": 7700,
+     "team": "DET"
+    },
+    {
+     "id": 53876,
+     "name": "DeAndre Carter",
+     "pos": "WR",
+     "salary": 4000,
      "team": "DET"
     },
     {
@@ -8049,6 +8056,13 @@
      "team": "PHI"
     },
     {
+     "id": 56510,
+     "name": "Kedon Slovis",
+     "pos": "QB",
+     "salary": 6500,
+     "team": "ARI"
+    },
+    {
      "id": 52350,
      "name": "Case Keenum",
      "pos": "QB",
@@ -8410,7 +8424,7 @@
     {
      "book": "FanDuel",
      "cap": 60000,
-     "count": 27,
+     "count": 28,
      "def": {
       "ATL": 6000,
       "DET": 6800
@@ -8430,6 +8444,13 @@
        "name": "Jared Goff",
        "pos": "QB",
        "salary": 10800,
+       "team": "DET"
+      },
+      {
+       "id": 53876,
+       "name": "DeAndre Carter",
+       "pos": "WR",
+       "salary": 1200,
        "team": "DET"
       },
       {
@@ -9002,7 +9023,7 @@
     {
      "book": "FanDuel",
      "cap": 60000,
-     "count": 28,
+     "count": 29,
      "def": {
       "ARI": 6200,
       "PHI": 6600
@@ -9191,6 +9212,13 @@
        "pos": "WR",
        "salary": 4000,
        "team": "PHI"
+      },
+      {
+       "id": 56510,
+       "name": "Kedon Slovis",
+       "pos": "QB",
+       "salary": 10200,
+       "team": "ARI"
       }
      ],
      "single": true,
