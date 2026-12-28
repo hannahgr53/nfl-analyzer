@@ -3,749 +3,700 @@
   "dk",
   "fd"
  ],
- "generated": "2026-12-27T18:40:44+00:00",
+ "generated": "2026-12-28T23:42:33+00:00",
  "note": "Salaries for the next slate. DraftKings comes from its own draftables feed; FanDuel from the public FanDuel Research projections GraphQL endpoint. Captain and MVP rows are dropped \u2014 the app applies the 1.5x multiplier itself. sources.<book>.singles holds one block per single-game (Showdown/MVP) slate for that book, each with its own salary scale and its two teams.",
  "sources": {
   "dk": {
    "book": "DraftKings",
    "cap": 50000,
-   "count": 108,
+   "count": 101,
    "def": {
-    "KC": 2700,
-    "LV": 2800,
-    "SF": 3300,
-    "TEN": 2300
+    "BAL": 2200,
+    "CIN": 3300,
+    "DET": 3200,
+    "NYG": 2300
    },
    "games": 2,
-   "kickoff": 1798387500000.0,
+   "kickoff": 1798488900000.0,
    "players": [
     {
-     "id": 830517,
-     "name": "Christian McCaffrey",
+     "id": 1214154,
+     "name": "Jahmyr Gibbs",
      "pos": "RB",
-     "salary": 8500,
-     "team": "SF"
+     "salary": 9800,
+     "team": "DET"
     },
     {
-     "id": 1164402,
-     "name": "Kenneth Walker III",
-     "pos": "RB",
-     "salary": 7700,
-     "team": "KC"
-    },
-    {
-     "id": 880398,
-     "name": "Tony Pollard",
-     "pos": "RB",
-     "salary": 7200,
-     "team": "TEN"
-    },
-    {
-     "id": 1441839,
-     "name": "Carnell Tate",
+     "id": 1127106,
+     "name": "Amon-Ra St. Brown",
      "pos": "WR",
-     "salary": 7100,
-     "team": "TEN"
+     "salary": 8400,
+     "team": "DET"
     },
     {
-     "id": 1121761,
-     "name": "Brock Purdy",
+     "id": 1109979,
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "salary": 8100,
+     "team": "CIN"
+    },
+    {
+     "id": 878785,
+     "name": "Joe Burrow",
      "pos": "QB",
-     "salary": 7000,
-     "team": "SF"
+     "salary": 6900,
+     "team": "CIN"
     },
     {
-     "id": 1285917,
-     "name": "Brock Bowers",
-     "pos": "TE",
+     "id": 1177053,
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "salary": 6900,
+     "team": "BAL"
+    },
+    {
+     "id": 1286059,
+     "name": "Malik Nabers",
+     "pos": "WR",
      "salary": 6800,
-     "team": "LV"
+     "team": "NYG"
     },
     {
-     "id": 1379646,
-     "name": "Ashton Jeanty",
+     "id": 1175184,
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "salary": 6700,
+     "team": "DET"
+    },
+    {
+     "id": 978579,
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "salary": 6600,
+     "team": "CIN"
+    },
+    {
+     "id": 1123379,
+     "name": "Chase Brown",
      "pos": "RB",
+     "salary": 6500,
+     "team": "CIN"
+    },
+    {
+     "id": 727837,
+     "name": "Jared Goff",
+     "pos": "QB",
      "salary": 6400,
-     "team": "LV"
+     "team": "DET"
     },
     {
-     "id": 733672,
-     "name": "George Kittle",
-     "pos": "TE",
-     "salary": 6300,
-     "team": "SF"
-    },
-    {
-     "id": 1228691,
-     "name": "Cam Ward",
-     "pos": "QB",
-     "salary": 6100,
-     "team": "TEN"
-    },
-    {
-     "id": 839031,
-     "name": "Patrick Mahomes",
-     "pos": "QB",
+     "id": 820734,
+     "name": "Samaje Perine",
+     "pos": "RB",
      "salary": 6000,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 593587,
-     "name": "Mike Evans",
-     "pos": "WR",
-     "salary": 5800,
-     "team": "SF"
-    },
-    {
-     "id": 1400786,
-     "name": "Fernando Mendoza",
-     "pos": "QB",
-     "salary": 5700,
-     "team": "LV"
-    },
-    {
-     "id": 1379251,
-     "name": "Emmett Johnson",
+     "id": 1280316,
+     "name": "Cam Skattebo",
      "pos": "RB",
-     "salary": 5700,
-     "team": "KC"
+     "salary": 5900,
+     "team": "NYG"
     },
     {
-     "id": 835749,
-     "name": "Deebo Samuel Sr.",
-     "pos": "WR",
-     "salary": 5500,
-     "team": "SF"
-    },
-    {
-     "id": 448240,
-     "name": "Travis Kelce",
+     "id": 1125111,
+     "name": "Isaiah Likely",
      "pos": "TE",
-     "salary": 5400,
-     "team": "KC"
+     "salary": 5800,
+     "team": "NYG"
     },
     {
-     "id": 1215077,
-     "name": "Josh Downs",
-     "pos": "WR",
+     "id": 1287599,
+     "name": "J.J. McCarthy",
+     "pos": "QB",
+     "salary": 5300,
+     "team": "NYG"
+    },
+    {
+     "id": 923109,
+     "name": "Justice Hill",
+     "pos": "RB",
+     "salary": 5300,
+     "team": "BAL"
+    },
+    {
+     "id": 732145,
+     "name": "Derrick Henry",
+     "pos": "RB",
      "salary": 5200,
-     "team": "KC"
+     "team": "BAL"
     },
     {
-     "id": 1395319,
-     "name": "Elic Ayomanor",
-     "pos": "WR",
+     "id": 607047,
+     "name": "Jacoby Brissett",
+     "pos": "QB",
      "salary": 5100,
-     "team": "TEN"
+     "team": "BAL"
     },
     {
-     "id": 1289428,
-     "name": "Mike Washington Jr.",
+     "id": 1109708,
+     "name": "Tyrone Tracy Jr.",
      "pos": "RB",
      "salary": 4900,
-     "team": "LV"
+     "team": "NYG"
     },
     {
-     "id": 1173538,
-     "name": "Rashee Rice",
-     "pos": "WR",
-     "salary": 4900,
-     "team": "KC"
-    },
-    {
-     "id": 557210,
-     "name": "Keenan Allen",
-     "pos": "WR",
+     "id": 1106832,
+     "name": "Isiah Pacheco",
+     "pos": "RB",
      "salary": 4800,
-     "team": "SF"
+     "team": "DET"
     },
     {
-     "id": 973945,
-     "name": "Mac Jones",
-     "pos": "QB",
-     "salary": 4500,
-     "team": "SF"
+     "id": 1168926,
+     "name": "Sam LaPorta",
+     "pos": "TE",
+     "salary": 4700,
+     "team": "DET"
     },
     {
-     "id": 1110681,
-     "name": "Justin Fields",
-     "pos": "QB",
-     "salary": 4500,
-     "team": "KC"
+     "id": 1381164,
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "salary": 4600,
+     "team": "DET"
     },
     {
-     "id": 1215772,
-     "name": "Kaelon Black",
+     "id": 1228730,
+     "name": "Tahj Brooks",
      "pos": "RB",
      "salary": 4500,
-     "team": "SF"
+     "team": "CIN"
     },
     {
-     "id": 1169430,
-     "name": "Tyjae Spears",
+     "id": 216342,
+     "name": "Joe Flacco",
+     "pos": "QB",
+     "salary": 4400,
+     "team": "CIN"
+    },
+    {
+     "id": 916466,
+     "name": "Devin Singletary",
      "pos": "RB",
-     "salary": 4500,
-     "team": "TEN"
+     "salary": 4400,
+     "team": "NYG"
     },
     {
-     "id": 1164979,
-     "name": "Tre Tucker",
-     "pos": "WR",
-     "salary": 4500,
-     "team": "LV"
-    },
-    {
-     "id": 1286818,
-     "name": "De'Zhaun Stribling",
-     "pos": "WR",
+     "id": 691536,
+     "name": "Jameis Winston",
+     "pos": "QB",
      "salary": 4300,
-     "team": "SF"
+     "team": "NYG"
     },
     {
-     "id": 1379264,
-     "name": "Nick Singleton",
+     "id": 1131457,
+     "name": "Jacob Saylors",
      "pos": "RB",
-     "salary": 4200,
-     "team": "TEN"
+     "salary": 4300,
+     "team": "DET"
     },
     {
-     "id": 1214183,
-     "name": "Xavier Restrepo",
+     "id": 1319589,
+     "name": "Malachi Fields",
      "pos": "WR",
      "salary": 4100,
-     "team": "TEN"
+     "team": "NYG"
     },
     {
-     "id": 1166989,
-     "name": "Kurtis Rourke",
+     "id": 877745,
+     "name": "Lamar Jackson",
      "pos": "QB",
      "salary": 4000,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 1286037,
-     "name": "Garrett Nussmeier",
+     "id": 1169299,
+     "name": "Joe Fagnano",
      "pos": "QB",
      "salary": 4000,
-     "team": "KC"
+     "team": "BAL"
     },
     {
-     "id": 1066811,
-     "name": "Aidan O'Connell",
+     "id": 913163,
+     "name": "Tyler Huntley",
      "pos": "QB",
      "salary": 4000,
-     "team": "LV"
+     "team": "BAL"
     },
     {
-     "id": 866216,
-     "name": "Brett Rypien",
+     "id": 913829,
+     "name": "Skylar Thompson",
      "pos": "QB",
      "salary": 4000,
-     "team": "LV"
+     "team": "BAL"
     },
     {
-     "id": 728169,
-     "name": "Mitchell Trubisky",
+     "id": 1123102,
+     "name": "Austin Reed",
      "pos": "QB",
      "salary": 4000,
-     "team": "TEN"
+     "team": "BAL"
     },
     {
-     "id": 976966,
-     "name": "Hendon Hooker",
+     "id": 1067089,
+     "name": "Sean Clifford",
      "pos": "QB",
      "salary": 4000,
-     "team": "TEN"
+     "team": "CIN"
     },
     {
-     "id": 1400657,
-     "name": "Jordan James",
+     "id": 1286260,
+     "name": "Jaxson Dart",
+     "pos": "QB",
+     "salary": 4000,
+     "team": "NYG"
+    },
+    {
+     "id": 1049254,
+     "name": "Jake Haener",
+     "pos": "QB",
+     "salary": 4000,
+     "team": "NYG"
+    },
+    {
+     "id": 741262,
+     "name": "Joshua Dobbs",
+     "pos": "QB",
+     "salary": 4000,
+     "team": "DET"
+    },
+    {
+     "id": 1286214,
+     "name": "Luke Altmyer",
+     "pos": "QB",
+     "salary": 4000,
+     "team": "DET"
+    },
+    {
+     "id": 1229133,
+     "name": "Rasheen Ali",
      "pos": "RB",
      "salary": 4000,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 1126338,
-     "name": "Isaac Guerendo",
+     "id": 1378284,
+     "name": "Adam Randall",
      "pos": "RB",
      "salary": 4000,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 501150,
-     "name": "Kyle Juszczyk",
+     "id": 1325830,
+     "name": "Lucas Scott",
      "pos": "RB",
      "salary": 4000,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 1377757,
-     "name": "Jaydn Ott",
+     "id": 1213345,
+     "name": "Kendall Milton",
      "pos": "RB",
      "salary": 4000,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 1313668,
-     "name": "Brashard Smith",
+     "id": 1229055,
+     "name": "Kentrel Bullock",
      "pos": "RB",
      "salary": 4000,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 1130245,
-     "name": "Ben VanSumeren",
+     "id": 1287641,
+     "name": "Phil Mafah",
      "pos": "RB",
      "salary": 4000,
-     "team": "KC"
+     "team": "NYG"
     },
     {
-     "id": 1214132,
-     "name": "Nate Carter",
+     "id": 658389,
+     "name": "Patrick Ricard",
      "pos": "RB",
      "salary": 4000,
-     "team": "KC"
+     "team": "NYG"
     },
     {
-     "id": 1122182,
-     "name": "Dylan Laube",
+     "id": 1665835,
+     "name": "Grant Finley",
      "pos": "RB",
      "salary": 4000,
-     "team": "LV"
+     "team": "NYG"
     },
     {
-     "id": 1049797,
-     "name": "Owen Wright",
+     "id": 1232898,
+     "name": "Jabari Small",
      "pos": "RB",
      "salary": 4000,
-     "team": "LV"
+     "team": "DET"
     },
     {
-     "id": 1317230,
-     "name": "Roman Hemby",
-     "pos": "RB",
-     "salary": 4000,
-     "team": "LV"
-    },
-    {
-     "id": 1057457,
-     "name": "Connor Heyward",
-     "pos": "RB",
-     "salary": 4000,
-     "team": "LV"
-    },
-    {
-     "id": 1125846,
-     "name": "Julius Chestnut",
-     "pos": "RB",
-     "salary": 4000,
-     "team": "TEN"
-    },
-    {
-     "id": 1229673,
-     "name": "Kalel Mullings",
-     "pos": "RB",
-     "salary": 4000,
-     "team": "TEN"
-    },
-    {
-     "id": 976329,
-     "name": "Michael Carter",
-     "pos": "RB",
-     "salary": 4000,
-     "team": "TEN"
-    },
-    {
-     "id": 1286046,
-     "name": "Jack Bech",
+     "id": 1458888,
+     "name": "Ja'Kobi Lane",
      "pos": "WR",
-     "salary": 4000,
-     "team": "LV"
+     "salary": 3900,
+     "team": "BAL"
     },
     {
-     "id": 727279,
-     "name": "Demarcus Robinson",
-     "pos": "WR",
-     "salary": 3800,
-     "team": "SF"
-    },
-    {
-     "id": 1326638,
-     "name": "Xavier Worthy",
-     "pos": "WR",
-     "salary": 3700,
-     "team": "KC"
-    },
-    {
-     "id": 1286438,
-     "name": "Gunnar Helm",
+     "id": 820699,
+     "name": "Mark Andrews",
      "pos": "TE",
      "salary": 3700,
-     "team": "TEN"
+     "team": "BAL"
     },
     {
-     "id": 884013,
-     "name": "Calvin Ridley",
-     "pos": "WR",
-     "salary": 3600,
-     "team": "TEN"
-    },
-    {
-     "id": 1222835,
-     "name": "Jordan Watkins",
-     "pos": "WR",
-     "salary": 3500,
-     "team": "SF"
-    },
-    {
-     "id": 1126817,
-     "name": "Jalen Nailor",
-     "pos": "WR",
-     "salary": 3500,
-     "team": "LV"
-    },
-    {
-     "id": 1382670,
-     "name": "Cyrus Allen",
+     "id": 1441362,
+     "name": "Isaac TeSlaa",
      "pos": "WR",
      "salary": 3400,
-     "team": "KC"
+     "team": "DET"
     },
     {
-     "id": 607864,
-     "name": "Brandin Cooks",
-     "pos": "WR",
+     "id": 836152,
+     "name": "Mike Gesicki",
+     "pos": "TE",
      "salary": 3300,
-     "team": "SF"
+     "team": "CIN"
     },
     {
-     "id": 1181861,
-     "name": "Jacob Cowing",
+     "id": 1392584,
+     "name": "Elijah Sarratt",
+     "pos": "WR",
+     "salary": 3200,
+     "team": "BAL"
+    },
+    {
+     "id": 1124851,
+     "name": "Andrei Iosivas",
      "pos": "WR",
      "salary": 3100,
-     "team": "SF"
+     "team": "CIN"
     },
     {
-     "id": 865801,
-     "name": "Christian Kirk",
+     "id": 912027,
+     "name": "Darnell Mooney",
+     "pos": "WR",
+     "salary": 3100,
+     "team": "NYG"
+    },
+    {
+     "id": 1108208,
+     "name": "Rashod Bateman",
      "pos": "WR",
      "salary": 3000,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 1161416,
-     "name": "Ricky Pearsall",
+     "id": 920756,
+     "name": "Devin Duvernay",
      "pos": "WR",
      "salary": 3000,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 1288045,
-     "name": "Will Pauling",
+     "id": 1323007,
+     "name": "Gage Larvadain",
      "pos": "WR",
      "salary": 3000,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 1390913,
-     "name": "Wesley Grimes",
+     "id": 1277914,
+     "name": "Devontez Walker",
      "pos": "WR",
      "salary": 3000,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 757521,
-     "name": "KhaDarel Hodge",
+     "id": 606551,
+     "name": "Chris Moore",
      "pos": "WR",
      "salary": 3000,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 1405106,
-     "name": "Andrew Armstrong",
+     "id": 1406878,
+     "name": "Colbie Young",
      "pos": "WR",
      "salary": 3000,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 1403491,
-     "name": "Jalen Royals",
+     "id": 1133320,
+     "name": "Dohnte Meyers",
      "pos": "WR",
      "salary": 3000,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 1110301,
-     "name": "Tyquan Thornton",
+     "id": 1215305,
+     "name": "Mitch Tinsley",
      "pos": "WR",
      "salary": 3000,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 1339352,
-     "name": "Jeff Caldwell",
+     "id": 1402692,
+     "name": "Noah Thomas",
      "pos": "WR",
      "salary": 3000,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 1213442,
-     "name": "Jimmy Holiday",
+     "id": 1286662,
+     "name": "Jordan Moore",
      "pos": "WR",
      "salary": 3000,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 1172637,
-     "name": "Cameron Ross",
+     "id": 1232892,
+     "name": "Jalin Hyatt",
      "pos": "WR",
      "salary": 3000,
-     "team": "KC"
+     "team": "NYG"
     },
     {
-     "id": 832220,
-     "name": "Justin Watson",
+     "id": 1177970,
+     "name": "Xavier Gipson",
      "pos": "WR",
      "salary": 3000,
-     "team": "KC"
+     "team": "NYG"
     },
     {
-     "id": 1379261,
-     "name": "Omari Evans",
+     "id": 1062765,
+     "name": "Calvin Austin III",
      "pos": "WR",
      "salary": 3000,
-     "team": "KC"
+     "team": "NYG"
     },
     {
-     "id": 1384869,
-     "name": "Dareke Young",
+     "id": 820866,
+     "name": "Braxton Berrios",
      "pos": "WR",
      "salary": 3000,
-     "team": "LV"
+     "team": "NYG"
     },
     {
-     "id": 1441191,
-     "name": "Malik Benson",
+     "id": 1168410,
+     "name": "Gunner Olszewski",
      "pos": "WR",
      "salary": 3000,
-     "team": "LV"
+     "team": "NYG"
     },
     {
-     "id": 1286164,
-     "name": "Dont'e Thornton Jr.",
+     "id": 1222139,
+     "name": "Dontae Fleming",
      "pos": "WR",
      "salary": 3000,
-     "team": "LV"
+     "team": "NYG"
     },
     {
-     "id": 1231079,
-     "name": "Jason Brownlee",
+     "id": 1180329,
+     "name": "Dalen Cambre",
      "pos": "WR",
      "salary": 3000,
-     "team": "LV"
+     "team": "NYG"
     },
     {
-     "id": 1130833,
-     "name": "Deven Thompkins",
+     "id": 1065052,
+     "name": "Tay Martin",
      "pos": "WR",
      "salary": 3000,
-     "team": "LV"
+     "team": "DET"
     },
     {
-     "id": 881058,
-     "name": "K.J. Osborn",
+     "id": 837087,
+     "name": "Tom Kennedy",
      "pos": "WR",
      "salary": 3000,
-     "team": "TEN"
+     "team": "DET"
     },
     {
-     "id": 1164875,
-     "name": "Wan'Dale Robinson",
+     "id": 1378910,
+     "name": "Kendrick Law",
      "pos": "WR",
      "salary": 3000,
-     "team": "TEN"
+     "team": "DET"
     },
     {
-     "id": 1215102,
-     "name": "Chimere Dike",
+     "id": 912061,
+     "name": "Cedrick Wilson Jr.",
      "pos": "WR",
      "salary": 3000,
-     "team": "TEN"
+     "team": "DET"
     },
     {
-     "id": 1585808,
-     "name": "Cameron Dorner",
+     "id": 1286480,
+     "name": "Dominic Lovett",
      "pos": "WR",
      "salary": 3000,
-     "team": "TEN"
+     "team": "DET"
     },
     {
-     "id": 1407491,
-     "name": "Tyren Montgomery",
+     "id": 881670,
+     "name": "Lucky Jackson",
      "pos": "WR",
      "salary": 3000,
-     "team": "TEN"
+     "team": "DET"
     },
     {
-     "id": 1178628,
-     "name": "Jamari Thrash",
-     "pos": "WR",
-     "salary": 3000,
-     "team": "TEN"
-    },
-    {
-     "id": 877913,
-     "name": "James Proche II",
-     "pos": "WR",
-     "salary": 3000,
-     "team": "TEN"
-    },
-    {
-     "id": 1056981,
-     "name": "Noah Gray",
+     "id": 837824,
+     "name": "Drew Sample",
      "pos": "TE",
-     "salary": 2900,
-     "team": "KC"
+     "salary": 2600,
+     "team": "CIN"
     },
     {
-     "id": 1232592,
-     "name": "Michael Mayer",
-     "pos": "TE",
-     "salary": 2800,
-     "team": "LV"
-    },
-    {
-     "id": 1122035,
-     "name": "Daniel Bellinger",
-     "pos": "TE",
-     "salary": 2700,
-     "team": "TEN"
-    },
-    {
-     "id": 946541,
-     "name": "Luke Farrell",
+     "id": 1229693,
+     "name": "Matt Hibner",
      "pos": "TE",
      "salary": 2500,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 1125589,
-     "name": "Brayden Willis",
+     "id": 1319948,
+     "name": "Josh Cuevas",
      "pos": "TE",
      "salary": 2500,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 1068872,
-     "name": "Jake Tonges",
+     "id": 606488,
+     "name": "Nick Vannett",
      "pos": "TE",
      "salary": 2500,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 866149,
-     "name": "Josiah Deguara",
+     "id": 749968,
+     "name": "Durham Smythe",
      "pos": "TE",
      "salary": 2500,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 1310628,
-     "name": "Khalil Dinkins",
+     "id": 1404295,
+     "name": "Ty Pezza",
      "pos": "TE",
      "salary": 2500,
-     "team": "SF"
+     "team": "BAL"
     },
     {
-     "id": 1287639,
-     "name": "Jake Briningstool",
+     "id": 1400852,
+     "name": "Jack Endries",
      "pos": "TE",
      "salary": 2500,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 1163272,
-     "name": "Jared Wiley",
+     "id": 1251513,
+     "name": "Cam Grandy",
      "pos": "TE",
      "salary": 2500,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 1288387,
-     "name": "John Michael Gyllenborg",
+     "id": 1164533,
+     "name": "Erick All Jr.",
      "pos": "TE",
      "salary": 2500,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 472623,
-     "name": "James Winchester",
+     "id": 1115394,
+     "name": "Tanner Hudson",
      "pos": "TE",
      "salary": 2500,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 1108526,
-     "name": "Thomas Odukoya",
+     "id": 1214242,
+     "name": "Caden Prieskorn",
      "pos": "TE",
      "salary": 2500,
-     "team": "KC"
+     "team": "CIN"
     },
     {
-     "id": 943093,
-     "name": "Ian Thomas",
+     "id": 1181739,
+     "name": "William Wagner",
      "pos": "TE",
      "salary": 2500,
-     "team": "LV"
+     "team": "CIN"
     },
     {
-     "id": 1468632,
-     "name": "Carter Runyon",
+     "id": 563293,
+     "name": "Chris Manhertz",
      "pos": "TE",
      "salary": 2500,
-     "team": "LV"
+     "team": "NYG"
     },
     {
-     "id": 1229749,
-     "name": "Patrick Gurd",
+     "id": 1214414,
+     "name": "Theo Johnson",
      "pos": "TE",
      "salary": 2500,
-     "team": "LV"
+     "team": "NYG"
     },
     {
-     "id": 1124199,
-     "name": "David Martin-Robinson",
+     "id": 1287655,
+     "name": "Thomas Fidone II",
      "pos": "TE",
      "salary": 2500,
-     "team": "TEN"
+     "team": "NYG"
     },
     {
-     "id": 921050,
-     "name": "Kylen Granson",
+     "id": 1247543,
+     "name": "Ben Mann",
      "pos": "TE",
      "salary": 2500,
-     "team": "TEN"
+     "team": "NYG"
     },
     {
-     "id": 1381307,
-     "name": "Jaren Kanak",
+     "id": 978120,
+     "name": "Brock Wright",
      "pos": "TE",
      "salary": 2500,
-     "team": "TEN"
+     "team": "DET"
     },
     {
-     "id": 1123364,
-     "name": "Joel Wilson",
+     "id": 861278,
+     "name": "Tyler Conklin",
      "pos": "TE",
      "salary": 2500,
-     "team": "TEN"
+     "team": "DET"
     },
     {
-     "id": 1131017,
-     "name": "John FitzPatrick",
+     "id": 1173254,
+     "name": "Thomas Gordon",
      "pos": "TE",
      "salary": 2500,
-     "team": "KC"
+     "team": "DET"
+    },
+    {
+     "id": 1285915,
+     "name": "Jackson Meeks",
+     "pos": "TE",
+     "salary": 2500,
+     "team": "DET"
+    },
+    {
+     "id": 1399934,
+     "name": "Miles Kitselman",
+     "pos": "TE",
+     "salary": 2500,
+     "team": "DET"
     }
    ],
    "single": false,
@@ -754,37 +705,950 @@
      "cap": 50000,
      "count": 50,
      "def": {
-      "LV": 5700,
+      "DET": 6300,
+      "NYG": 4800
+     },
+     "players": [
+      {
+       "id": 1214154,
+       "name": "Jahmyr Gibbs",
+       "pos": "RB",
+       "salary": 19200,
+       "team": "DET"
+      },
+      {
+       "id": 1127106,
+       "name": "Amon-Ra St. Brown",
+       "pos": "WR",
+       "salary": 17100,
+       "team": "DET"
+      },
+      {
+       "id": 727837,
+       "name": "Jared Goff",
+       "pos": "QB",
+       "salary": 15600,
+       "team": "DET"
+      },
+      {
+       "id": 1286059,
+       "name": "Malik Nabers",
+       "pos": "WR",
+       "salary": 14700,
+       "team": "NYG"
+      },
+      {
+       "id": 1175184,
+       "name": "Jameson Williams",
+       "pos": "WR",
+       "salary": 14100,
+       "team": "DET"
+      },
+      {
+       "id": 1287599,
+       "name": "J.J. McCarthy",
+       "pos": "QB",
+       "salary": 13500,
+       "team": "NYG"
+      },
+      {
+       "id": 1125111,
+       "name": "Isaiah Likely",
+       "pos": "TE",
+       "salary": 13200,
+       "team": "NYG"
+      },
+      {
+       "id": 1280316,
+       "name": "Cam Skattebo",
+       "pos": "RB",
+       "salary": 12600,
+       "team": "NYG"
+      },
+      {
+       "id": 691536,
+       "name": "Jameis Winston",
+       "pos": "QB",
+       "salary": 12000,
+       "team": "NYG"
+      },
+      {
+       "id": 1168926,
+       "name": "Sam LaPorta",
+       "pos": "TE",
+       "salary": 10200,
+       "team": "DET"
+      },
+      {
+       "id": 1286260,
+       "name": "Jaxson Dart",
+       "pos": "QB",
+       "salary": 9000,
+       "team": "NYG"
+      },
+      {
+       "id": 1049254,
+       "name": "Jake Haener",
+       "pos": "QB",
+       "salary": 9000,
+       "team": "NYG"
+      },
+      {
+       "id": 1286214,
+       "name": "Luke Altmyer",
+       "pos": "QB",
+       "salary": 9000,
+       "team": "DET"
+      },
+      {
+       "id": 741262,
+       "name": "Joshua Dobbs",
+       "pos": "QB",
+       "salary": 9000,
+       "team": "DET"
+      },
+      {
+       "id": 1109708,
+       "name": "Tyrone Tracy Jr.",
+       "pos": "RB",
+       "salary": 8100,
+       "team": "NYG"
+      },
+      {
+       "id": 1319589,
+       "name": "Malachi Fields",
+       "pos": "WR",
+       "salary": 7200,
+       "team": "NYG"
+      },
+      {
+       "id": 1441362,
+       "name": "Isaac TeSlaa",
+       "pos": "WR",
+       "salary": 6600,
+       "team": "DET"
+      },
+      {
+       "id": 1106832,
+       "name": "Isiah Pacheco",
+       "pos": "RB",
+       "salary": 5700,
+       "team": "DET"
+      },
+      {
+       "id": 1381164,
+       "name": "Sione Vaki",
+       "pos": "RB",
+       "salary": 5100,
+       "team": "DET"
+      },
+      {
+       "id": 1232892,
+       "name": "Jalin Hyatt",
+       "pos": "WR",
+       "salary": 4500,
+       "team": "NYG"
+      },
+      {
+       "id": 916466,
+       "name": "Devin Singletary",
+       "pos": "RB",
+       "salary": 4200,
+       "team": "NYG"
+      },
+      {
+       "id": 1131457,
+       "name": "Jacob Saylors",
+       "pos": "RB",
+       "salary": 3600,
+       "team": "DET"
+      },
+      {
+       "id": 912027,
+       "name": "Darnell Mooney",
+       "pos": "WR",
+       "salary": 3300,
+       "team": "NYG"
+      },
+      {
+       "id": 1065052,
+       "name": "Tay Martin",
+       "pos": "WR",
+       "salary": 3000,
+       "team": "DET"
+      },
+      {
+       "id": 912061,
+       "name": "Cedrick Wilson Jr.",
+       "pos": "WR",
+       "salary": 2700,
+       "team": "DET"
+      },
+      {
+       "id": 1214414,
+       "name": "Theo Johnson",
+       "pos": "TE",
+       "salary": 2400,
+       "team": "NYG"
+      },
+      {
+       "id": 978120,
+       "name": "Brock Wright",
+       "pos": "TE",
+       "salary": 2100,
+       "team": "DET"
+      },
+      {
+       "id": 861278,
+       "name": "Tyler Conklin",
+       "pos": "TE",
+       "salary": 1800,
+       "team": "DET"
+      },
+      {
+       "id": 1177970,
+       "name": "Xavier Gipson",
+       "pos": "WR",
+       "salary": 1500,
+       "team": "NYG"
+      },
+      {
+       "id": 1286480,
+       "name": "Dominic Lovett",
+       "pos": "WR",
+       "salary": 1200,
+       "team": "DET"
+      },
+      {
+       "id": 563293,
+       "name": "Chris Manhertz",
+       "pos": "TE",
+       "salary": 900,
+       "team": "NYG"
+      },
+      {
+       "id": 658389,
+       "name": "Patrick Ricard",
+       "pos": "RB",
+       "salary": 600,
+       "team": "NYG"
+      },
+      {
+       "id": 1287641,
+       "name": "Phil Mafah",
+       "pos": "RB",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1232898,
+       "name": "Jabari Small",
+       "pos": "RB",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 1665835,
+       "name": "Grant Finley",
+       "pos": "RB",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 820866,
+       "name": "Braxton Berrios",
+       "pos": "WR",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1168410,
+       "name": "Gunner Olszewski",
+       "pos": "WR",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1062765,
+       "name": "Calvin Austin III",
+       "pos": "WR",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 837087,
+       "name": "Tom Kennedy",
+       "pos": "WR",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 1222139,
+       "name": "Dontae Fleming",
+       "pos": "WR",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 881670,
+       "name": "Lucky Jackson",
+       "pos": "WR",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 1180329,
+       "name": "Dalen Cambre",
+       "pos": "WR",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1378910,
+       "name": "Kendrick Law",
+       "pos": "WR",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 1287655,
+       "name": "Thomas Fidone II",
+       "pos": "TE",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1173254,
+       "name": "Thomas Gordon",
+       "pos": "TE",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 1285915,
+       "name": "Jackson Meeks",
+       "pos": "TE",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 1247543,
+       "name": "Ben Mann",
+       "pos": "TE",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1399934,
+       "name": "Miles Kitselman",
+       "pos": "TE",
+       "salary": 300,
+       "team": "DET"
+      }
+     ],
+     "slate": "DET @ NYG, Mon Dec 28",
+     "teams": [
+      "DET",
+      "NYG"
+     ]
+    },
+    {
+     "cap": 50000,
+     "count": 50,
+     "def": {
+      "DET": 6300,
+      "NYG": 4800
+     },
+     "players": [
+      {
+       "id": 1214154,
+       "name": "Jahmyr Gibbs",
+       "pos": "RB",
+       "salary": 19200,
+       "team": "DET"
+      },
+      {
+       "id": 1127106,
+       "name": "Amon-Ra St. Brown",
+       "pos": "WR",
+       "salary": 17100,
+       "team": "DET"
+      },
+      {
+       "id": 727837,
+       "name": "Jared Goff",
+       "pos": "QB",
+       "salary": 15600,
+       "team": "DET"
+      },
+      {
+       "id": 1286059,
+       "name": "Malik Nabers",
+       "pos": "WR",
+       "salary": 14700,
+       "team": "NYG"
+      },
+      {
+       "id": 1175184,
+       "name": "Jameson Williams",
+       "pos": "WR",
+       "salary": 14100,
+       "team": "DET"
+      },
+      {
+       "id": 1287599,
+       "name": "J.J. McCarthy",
+       "pos": "QB",
+       "salary": 13500,
+       "team": "NYG"
+      },
+      {
+       "id": 1125111,
+       "name": "Isaiah Likely",
+       "pos": "TE",
+       "salary": 13200,
+       "team": "NYG"
+      },
+      {
+       "id": 1280316,
+       "name": "Cam Skattebo",
+       "pos": "RB",
+       "salary": 12600,
+       "team": "NYG"
+      },
+      {
+       "id": 691536,
+       "name": "Jameis Winston",
+       "pos": "QB",
+       "salary": 12000,
+       "team": "NYG"
+      },
+      {
+       "id": 1168926,
+       "name": "Sam LaPorta",
+       "pos": "TE",
+       "salary": 10200,
+       "team": "DET"
+      },
+      {
+       "id": 1049254,
+       "name": "Jake Haener",
+       "pos": "QB",
+       "salary": 9000,
+       "team": "NYG"
+      },
+      {
+       "id": 1286214,
+       "name": "Luke Altmyer",
+       "pos": "QB",
+       "salary": 9000,
+       "team": "DET"
+      },
+      {
+       "id": 741262,
+       "name": "Joshua Dobbs",
+       "pos": "QB",
+       "salary": 9000,
+       "team": "DET"
+      },
+      {
+       "id": 1286260,
+       "name": "Jaxson Dart",
+       "pos": "QB",
+       "salary": 9000,
+       "team": "NYG"
+      },
+      {
+       "id": 1109708,
+       "name": "Tyrone Tracy Jr.",
+       "pos": "RB",
+       "salary": 8100,
+       "team": "NYG"
+      },
+      {
+       "id": 1319589,
+       "name": "Malachi Fields",
+       "pos": "WR",
+       "salary": 7200,
+       "team": "NYG"
+      },
+      {
+       "id": 1441362,
+       "name": "Isaac TeSlaa",
+       "pos": "WR",
+       "salary": 6600,
+       "team": "DET"
+      },
+      {
+       "id": 1106832,
+       "name": "Isiah Pacheco",
+       "pos": "RB",
+       "salary": 5700,
+       "team": "DET"
+      },
+      {
+       "id": 1381164,
+       "name": "Sione Vaki",
+       "pos": "RB",
+       "salary": 5100,
+       "team": "DET"
+      },
+      {
+       "id": 1232892,
+       "name": "Jalin Hyatt",
+       "pos": "WR",
+       "salary": 4500,
+       "team": "NYG"
+      },
+      {
+       "id": 916466,
+       "name": "Devin Singletary",
+       "pos": "RB",
+       "salary": 4200,
+       "team": "NYG"
+      },
+      {
+       "id": 1131457,
+       "name": "Jacob Saylors",
+       "pos": "RB",
+       "salary": 3600,
+       "team": "DET"
+      },
+      {
+       "id": 912027,
+       "name": "Darnell Mooney",
+       "pos": "WR",
+       "salary": 3300,
+       "team": "NYG"
+      },
+      {
+       "id": 1065052,
+       "name": "Tay Martin",
+       "pos": "WR",
+       "salary": 3000,
+       "team": "DET"
+      },
+      {
+       "id": 912061,
+       "name": "Cedrick Wilson Jr.",
+       "pos": "WR",
+       "salary": 2700,
+       "team": "DET"
+      },
+      {
+       "id": 1214414,
+       "name": "Theo Johnson",
+       "pos": "TE",
+       "salary": 2400,
+       "team": "NYG"
+      },
+      {
+       "id": 978120,
+       "name": "Brock Wright",
+       "pos": "TE",
+       "salary": 2100,
+       "team": "DET"
+      },
+      {
+       "id": 861278,
+       "name": "Tyler Conklin",
+       "pos": "TE",
+       "salary": 1800,
+       "team": "DET"
+      },
+      {
+       "id": 1177970,
+       "name": "Xavier Gipson",
+       "pos": "WR",
+       "salary": 1500,
+       "team": "NYG"
+      },
+      {
+       "id": 1286480,
+       "name": "Dominic Lovett",
+       "pos": "WR",
+       "salary": 1200,
+       "team": "DET"
+      },
+      {
+       "id": 563293,
+       "name": "Chris Manhertz",
+       "pos": "TE",
+       "salary": 900,
+       "team": "NYG"
+      },
+      {
+       "id": 658389,
+       "name": "Patrick Ricard",
+       "pos": "RB",
+       "salary": 600,
+       "team": "NYG"
+      },
+      {
+       "id": 1287655,
+       "name": "Thomas Fidone II",
+       "pos": "TE",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 881670,
+       "name": "Lucky Jackson",
+       "pos": "WR",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 1665835,
+       "name": "Grant Finley",
+       "pos": "RB",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1180329,
+       "name": "Dalen Cambre",
+       "pos": "WR",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 820866,
+       "name": "Braxton Berrios",
+       "pos": "WR",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1378910,
+       "name": "Kendrick Law",
+       "pos": "WR",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 1247543,
+       "name": "Ben Mann",
+       "pos": "TE",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1287641,
+       "name": "Phil Mafah",
+       "pos": "RB",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1168410,
+       "name": "Gunner Olszewski",
+       "pos": "WR",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1222139,
+       "name": "Dontae Fleming",
+       "pos": "WR",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1173254,
+       "name": "Thomas Gordon",
+       "pos": "TE",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 1399934,
+       "name": "Miles Kitselman",
+       "pos": "TE",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 837087,
+       "name": "Tom Kennedy",
+       "pos": "WR",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 1285915,
+       "name": "Jackson Meeks",
+       "pos": "TE",
+       "salary": 300,
+       "team": "DET"
+      },
+      {
+       "id": 1062765,
+       "name": "Calvin Austin III",
+       "pos": "WR",
+       "salary": 300,
+       "team": "NYG"
+      },
+      {
+       "id": 1232898,
+       "name": "Jabari Small",
+       "pos": "RB",
+       "salary": 300,
+       "team": "DET"
+      }
+     ],
+     "slate": "DET @ NYG, Mon Dec 28",
+     "teams": [
+      "DET",
+      "NYG"
+     ]
+    },
+    {
+     "cap": 50000,
+     "count": 32,
+     "def": {
+      "DAL": 5400,
+      "MIN": 5100
+     },
+     "players": [
+      {
+       "id": 879799,
+       "name": "Kyler Murray",
+       "pos": "QB",
+       "salary": 16200,
+       "team": "MIN"
+      },
+      {
+       "id": 591816,
+       "name": "Dak Prescott",
+       "pos": "QB",
+       "salary": 15600,
+       "team": "DAL"
+      },
+      {
+       "id": 1107881,
+       "name": "Javonte Williams",
+       "pos": "RB",
+       "salary": 14700,
+       "team": "DAL"
+      },
+      {
+       "id": 1062020,
+       "name": "CeeDee Lamb",
+       "pos": "WR",
+       "salary": 14100,
+       "team": "DAL"
+      },
+      {
+       "id": 1069535,
+       "name": "Justin Jefferson",
+       "pos": "WR",
+       "salary": 13800,
+       "team": "MIN"
+      },
+      {
+       "id": 741314,
+       "name": "Aaron Jones Sr.",
+       "pos": "RB",
+       "salary": 12600,
+       "team": "MIN"
+      },
+      {
+       "id": 1172053,
+       "name": "George Pickens",
+       "pos": "WR",
+       "salary": 11700,
+       "team": "DAL"
+      },
+      {
+       "id": 1214250,
+       "name": "Jordan Addison",
+       "pos": "WR",
+       "salary": 10800,
+       "team": "MIN"
+      },
+      {
+       "id": 1065361,
+       "name": "Jake Ferguson",
+       "pos": "TE",
+       "salary": 9900,
+       "team": "DAL"
+      },
+      {
+       "id": 923915,
+       "name": "T.J. Hockenson",
+       "pos": "TE",
+       "salary": 9300,
+       "team": "MIN"
+      },
+      {
+       "id": 1287599,
+       "name": "J.J. McCarthy",
+       "pos": "QB",
+       "salary": 9000,
+       "team": "MIN"
+      },
+      {
+       "id": 1168245,
+       "name": "Sam Howell",
+       "pos": "QB",
+       "salary": 9000,
+       "team": "DAL"
+      },
+      {
+       "id": 1393832,
+       "name": "Ryan Flournoy",
+       "pos": "WR",
+       "salary": 6000,
+       "team": "DAL"
+      },
+      {
+       "id": 867009,
+       "name": "Jauan Jennings",
+       "pos": "WR",
+       "salary": 5700,
+       "team": "MIN"
+      },
+      {
+       "id": 1130242,
+       "name": "Luke Schoonmaker",
+       "pos": "TE",
+       "salary": 4500,
+       "team": "DAL"
+      },
+      {
+       "id": 1130976,
+       "name": "Hunter Luepke",
+       "pos": "RB",
+       "salary": 3600,
+       "team": "DAL"
+      },
+      {
+       "id": 1216808,
+       "name": "Ben Yurosek",
+       "pos": "TE",
+       "salary": 3300,
+       "team": "MIN"
+      },
+      {
+       "id": 1116001,
+       "name": "Jordan Mason",
+       "pos": "RB",
+       "salary": 3000,
+       "team": "MIN"
+      },
+      {
+       "id": 975028,
+       "name": "Malik Davis",
+       "pos": "RB",
+       "salary": 2700,
+       "team": "DAL"
+      },
+      {
+       "id": 1287587,
+       "name": "Tai Felton",
+       "pos": "WR",
+       "salary": 2400,
+       "team": "MIN"
+      },
+      {
+       "id": 1116817,
+       "name": "Emari Demercado",
+       "pos": "RB",
+       "salary": 2100,
+       "team": "DAL"
+      },
+      {
+       "id": 1325562,
+       "name": "Max Bredeson",
+       "pos": "RB",
+       "salary": 1800,
+       "team": "MIN"
+      },
+      {
+       "id": 1176782,
+       "name": "Jonathan Mingo",
+       "pos": "WR",
+       "salary": 1500,
+       "team": "DAL"
+      },
+      {
+       "id": 865958,
+       "name": "KaVontae Turpin",
+       "pos": "WR",
+       "salary": 1500,
+       "team": "DAL"
+      },
+      {
+       "id": 1108202,
+       "name": "Brevyn Spann-Ford",
+       "pos": "TE",
+       "salary": 1500,
+       "team": "DAL"
+      },
+      {
+       "id": 1228728,
+       "name": "Myles Price",
+       "pos": "WR",
+       "salary": 1500,
+       "team": "MIN"
+      },
+      {
+       "id": 1396942,
+       "name": "Dillon Bell",
+       "pos": "WR",
+       "salary": 1500,
+       "team": "MIN"
+      },
+      {
+       "id": 1389217,
+       "name": "Camden Brown",
+       "pos": "WR",
+       "salary": 1500,
+       "team": "DAL"
+      },
+      {
+       "id": 1287258,
+       "name": "Gavin Bartholomew",
+       "pos": "TE",
+       "salary": 1500,
+       "team": "MIN"
+      },
+      {
+       "id": 1390910,
+       "name": "Demond Claiborne",
+       "pos": "RB",
+       "salary": 1500,
+       "team": "MIN"
+      }
+     ],
+     "slate": "DAL @ MIN, Tue Dec 29",
+     "teams": [
+      "DAL",
+      "MIN"
+     ]
+    },
+    {
+     "cap": 50000,
+     "count": 31,
+     "def": {
+      "SF": 5400,
       "TEN": 5100
      },
      "players": [
       {
-       "id": 880398,
-       "name": "Tony Pollard",
+       "id": 830517,
+       "name": "Christian McCaffrey",
        "pos": "RB",
-       "salary": 16800,
-       "team": "TEN"
+       "salary": 18600,
+       "team": "SF"
       },
       {
-       "id": 1441839,
-       "name": "Carnell Tate",
-       "pos": "WR",
-       "salary": 16500,
-       "team": "TEN"
-      },
-      {
-       "id": 1285917,
-       "name": "Brock Bowers",
-       "pos": "TE",
-       "salary": 16200,
-       "team": "LV"
-      },
-      {
-       "id": 1379646,
-       "name": "Ashton Jeanty",
-       "pos": "RB",
-       "salary": 15600,
-       "team": "LV"
+       "id": 1121761,
+       "name": "Brock Purdy",
+       "pos": "QB",
+       "salary": 15900,
+       "team": "SF"
       },
       {
        "id": 1228691,
@@ -794,60 +1658,60 @@
        "team": "TEN"
       },
       {
-       "id": 1400786,
-       "name": "Fernando Mendoza",
-       "pos": "QB",
-       "salary": 14400,
-       "team": "LV"
+       "id": 593587,
+       "name": "Mike Evans",
+       "pos": "WR",
+       "salary": 13800,
+       "team": "SF"
       },
       {
-       "id": 1395319,
-       "name": "Elic Ayomanor",
+       "id": 880398,
+       "name": "Tony Pollard",
+       "pos": "RB",
+       "salary": 12600,
+       "team": "TEN"
+      },
+      {
+       "id": 1164875,
+       "name": "Wan'Dale Robinson",
        "pos": "WR",
        "salary": 12000,
        "team": "TEN"
       },
       {
-       "id": 1164979,
-       "name": "Tre Tucker",
+       "id": 1441839,
+       "name": "Carnell Tate",
        "pos": "WR",
-       "salary": 10500,
-       "team": "LV"
+       "salary": 11400,
+       "team": "TEN"
       },
       {
-       "id": 1214183,
-       "name": "Xavier Restrepo",
+       "id": 733672,
+       "name": "George Kittle",
+       "pos": "TE",
+       "salary": 10800,
+       "team": "SF"
+      },
+      {
+       "id": 1286818,
+       "name": "De'Zhaun Stribling",
        "pos": "WR",
        "salary": 9900,
-       "team": "TEN"
+       "team": "SF"
       },
       {
-       "id": 1286046,
-       "name": "Jack Bech",
+       "id": 835749,
+       "name": "Deebo Samuel Sr.",
        "pos": "WR",
-       "salary": 9600,
-       "team": "LV"
+       "salary": 9300,
+       "team": "SF"
       },
       {
-       "id": 1066811,
-       "name": "Aidan O'Connell",
+       "id": 973945,
+       "name": "Mac Jones",
        "pos": "QB",
        "salary": 9000,
-       "team": "LV"
-      },
-      {
-       "id": 976966,
-       "name": "Hendon Hooker",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "TEN"
-      },
-      {
-       "id": 866216,
-       "name": "Brett Rypien",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "LV"
+       "team": "SF"
       },
       {
        "id": 728169,
@@ -860,2061 +1724,131 @@
        "id": 1286438,
        "name": "Gunnar Helm",
        "pos": "TE",
-       "salary": 8100,
-       "team": "TEN"
-      },
-      {
-       "id": 1232592,
-       "name": "Michael Mayer",
-       "pos": "TE",
-       "salary": 7200,
-       "team": "LV"
-      },
-      {
-       "id": 1289428,
-       "name": "Mike Washington Jr.",
-       "pos": "RB",
        "salary": 6600,
-       "team": "LV"
-      },
-      {
-       "id": 1169430,
-       "name": "Tyjae Spears",
-       "pos": "RB",
-       "salary": 6000,
        "team": "TEN"
       },
       {
        "id": 884013,
        "name": "Calvin Ridley",
        "pos": "WR",
-       "salary": 5400,
+       "salary": 6300,
        "team": "TEN"
       },
       {
-       "id": 1126817,
-       "name": "Jalen Nailor",
-       "pos": "WR",
-       "salary": 4500,
-       "team": "LV"
+       "id": 1169430,
+       "name": "Tyjae Spears",
+       "pos": "RB",
+       "salary": 3900,
+       "team": "TEN"
       },
       {
        "id": 1122035,
        "name": "Daniel Bellinger",
        "pos": "TE",
-       "salary": 4200,
-       "team": "TEN"
-      },
-      {
-       "id": 1379264,
-       "name": "Nick Singleton",
-       "pos": "RB",
-       "salary": 3600,
-       "team": "TEN"
-      },
-      {
-       "id": 1384869,
-       "name": "Dareke Young",
-       "pos": "WR",
        "salary": 3000,
-       "team": "LV"
+       "team": "TEN"
       },
       {
-       "id": 1441191,
-       "name": "Malik Benson",
-       "pos": "WR",
+       "id": 1068872,
+       "name": "Jake Tonges",
+       "pos": "TE",
        "salary": 2700,
-       "team": "LV"
-      },
-      {
-       "id": 943093,
-       "name": "Ian Thomas",
-       "pos": "TE",
-       "salary": 2400,
-       "team": "LV"
-      },
-      {
-       "id": 1122182,
-       "name": "Dylan Laube",
-       "pos": "RB",
-       "salary": 2100,
-       "team": "LV"
-      },
-      {
-       "id": 1130833,
-       "name": "Deven Thompkins",
-       "pos": "WR",
-       "salary": 1800,
-       "team": "LV"
-      },
-      {
-       "id": 976329,
-       "name": "Michael Carter",
-       "pos": "RB",
-       "salary": 1500,
-       "team": "TEN"
-      },
-      {
-       "id": 1229673,
-       "name": "Kalel Mullings",
-       "pos": "RB",
-       "salary": 1200,
-       "team": "TEN"
-      },
-      {
-       "id": 1125846,
-       "name": "Julius Chestnut",
-       "pos": "RB",
-       "salary": 600,
-       "team": "TEN"
-      },
-      {
-       "id": 1057457,
-       "name": "Connor Heyward",
-       "pos": "RB",
-       "salary": 300,
-       "team": "LV"
-      },
-      {
-       "id": 1317230,
-       "name": "Roman Hemby",
-       "pos": "RB",
-       "salary": 300,
-       "team": "LV"
-      },
-      {
-       "id": 1049797,
-       "name": "Owen Wright",
-       "pos": "RB",
-       "salary": 300,
-       "team": "LV"
-      },
-      {
-       "id": 1164875,
-       "name": "Wan'Dale Robinson",
-       "pos": "WR",
-       "salary": 300,
-       "team": "TEN"
-      },
-      {
-       "id": 1215102,
-       "name": "Chimere Dike",
-       "pos": "WR",
-       "salary": 300,
-       "team": "TEN"
-      },
-      {
-       "id": 1585808,
-       "name": "Cameron Dorner",
-       "pos": "WR",
-       "salary": 300,
-       "team": "TEN"
-      },
-      {
-       "id": 1178628,
-       "name": "Jamari Thrash",
-       "pos": "WR",
-       "salary": 300,
-       "team": "TEN"
-      },
-      {
-       "id": 1407491,
-       "name": "Tyren Montgomery",
-       "pos": "WR",
-       "salary": 300,
-       "team": "TEN"
-      },
-      {
-       "id": 1231079,
-       "name": "Jason Brownlee",
-       "pos": "WR",
-       "salary": 300,
-       "team": "LV"
-      },
-      {
-       "id": 877913,
-       "name": "James Proche II",
-       "pos": "WR",
-       "salary": 300,
-       "team": "TEN"
-      },
-      {
-       "id": 1286164,
-       "name": "Dont'e Thornton Jr.",
-       "pos": "WR",
-       "salary": 300,
-       "team": "LV"
-      },
-      {
-       "id": 881058,
-       "name": "K.J. Osborn",
-       "pos": "WR",
-       "salary": 300,
-       "team": "TEN"
-      },
-      {
-       "id": 1123364,
-       "name": "Joel Wilson",
-       "pos": "TE",
-       "salary": 300,
-       "team": "TEN"
-      },
-      {
-       "id": 1229749,
-       "name": "Patrick Gurd",
-       "pos": "TE",
-       "salary": 300,
-       "team": "LV"
-      },
-      {
-       "id": 1381307,
-       "name": "Jaren Kanak",
-       "pos": "TE",
-       "salary": 300,
-       "team": "TEN"
-      },
-      {
-       "id": 1468632,
-       "name": "Carter Runyon",
-       "pos": "TE",
-       "salary": 300,
-       "team": "LV"
-      },
-      {
-       "id": 921050,
-       "name": "Kylen Granson",
-       "pos": "TE",
-       "salary": 300,
-       "team": "TEN"
-      },
-      {
-       "id": 1124199,
-       "name": "David Martin-Robinson",
-       "pos": "TE",
-       "salary": 300,
-       "team": "TEN"
-      }
-     ],
-     "slate": "LV @ TEN, Sun Dec 27",
-     "teams": [
-      "LV",
-      "TEN"
-     ]
-    },
-    {
-     "cap": 50000,
-     "count": 58,
-     "def": {
-      "KC": 5400,
-      "SF": 6300
-     },
-     "players": [
-      {
-       "id": 830517,
-       "name": "Christian McCaffrey",
-       "pos": "RB",
-       "salary": 17100,
-       "team": "SF"
-      },
-      {
-       "id": 1121761,
-       "name": "Brock Purdy",
-       "pos": "QB",
-       "salary": 16500,
-       "team": "SF"
-      },
-      {
-       "id": 1164402,
-       "name": "Kenneth Walker III",
-       "pos": "RB",
-       "salary": 16200,
-       "team": "KC"
-      },
-      {
-       "id": 839031,
-       "name": "Patrick Mahomes",
-       "pos": "QB",
-       "salary": 15000,
-       "team": "KC"
-      },
-      {
-       "id": 733672,
-       "name": "George Kittle",
-       "pos": "TE",
-       "salary": 14100,
-       "team": "SF"
-      },
-      {
-       "id": 973945,
-       "name": "Mac Jones",
-       "pos": "QB",
-       "salary": 13500,
-       "team": "SF"
-      },
-      {
-       "id": 593587,
-       "name": "Mike Evans",
-       "pos": "WR",
-       "salary": 13200,
-       "team": "SF"
-      },
-      {
-       "id": 448240,
-       "name": "Travis Kelce",
-       "pos": "TE",
-       "salary": 12600,
-       "team": "KC"
-      },
-      {
-       "id": 835749,
-       "name": "Deebo Samuel Sr.",
-       "pos": "WR",
-       "salary": 12000,
-       "team": "SF"
-      },
-      {
-       "id": 1215077,
-       "name": "Josh Downs",
-       "pos": "WR",
-       "salary": 10500,
-       "team": "KC"
-      },
-      {
-       "id": 557210,
-       "name": "Keenan Allen",
-       "pos": "WR",
-       "salary": 10200,
-       "team": "SF"
-      },
-      {
-       "id": 1173538,
-       "name": "Rashee Rice",
-       "pos": "WR",
-       "salary": 9600,
-       "team": "KC"
-      },
-      {
-       "id": 1110681,
-       "name": "Justin Fields",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "KC"
-      },
-      {
-       "id": 1286037,
-       "name": "Garrett Nussmeier",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "KC"
-      },
-      {
-       "id": 1166989,
-       "name": "Kurtis Rourke",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "SF"
-      },
-      {
-       "id": 1286818,
-       "name": "De'Zhaun Stribling",
-       "pos": "WR",
-       "salary": 8700,
-       "team": "SF"
-      },
-      {
-       "id": 1379251,
-       "name": "Emmett Johnson",
-       "pos": "RB",
-       "salary": 7200,
-       "team": "KC"
-      },
-      {
-       "id": 1215772,
-       "name": "Kaelon Black",
-       "pos": "RB",
-       "salary": 6600,
-       "team": "SF"
-      },
-      {
-       "id": 1326638,
-       "name": "Xavier Worthy",
-       "pos": "WR",
-       "salary": 6000,
-       "team": "KC"
-      },
-      {
-       "id": 727279,
-       "name": "Demarcus Robinson",
-       "pos": "WR",
-       "salary": 5700,
-       "team": "SF"
-      },
-      {
-       "id": 1382670,
-       "name": "Cyrus Allen",
-       "pos": "WR",
-       "salary": 5100,
-       "team": "KC"
-      },
-      {
-       "id": 1222835,
-       "name": "Jordan Watkins",
-       "pos": "WR",
-       "salary": 4500,
-       "team": "SF"
-      },
-      {
-       "id": 607864,
-       "name": "Brandin Cooks",
-       "pos": "WR",
-       "salary": 4200,
-       "team": "SF"
-      },
-      {
-       "id": 1056981,
-       "name": "Noah Gray",
-       "pos": "TE",
-       "salary": 3600,
-       "team": "KC"
-      },
-      {
-       "id": 1181861,
-       "name": "Jacob Cowing",
-       "pos": "WR",
-       "salary": 3300,
        "team": "SF"
       },
       {
        "id": 501150,
        "name": "Kyle Juszczyk",
        "pos": "RB",
-       "salary": 3000,
+       "salary": 2400,
        "team": "SF"
+      },
+      {
+       "id": 1215772,
+       "name": "Kaelon Black",
+       "pos": "RB",
+       "salary": 2100,
+       "team": "SF"
+      },
+      {
+       "id": 921050,
+       "name": "Kylen Granson",
+       "pos": "TE",
+       "salary": 1800,
+       "team": "TEN"
+      },
+      {
+       "id": 1379264,
+       "name": "Nick Singleton",
+       "pos": "RB",
+       "salary": 1500,
+       "team": "TEN"
+      },
+      {
+       "id": 727279,
+       "name": "Demarcus Robinson",
+       "pos": "WR",
+       "salary": 1500,
+       "team": "SF"
+      },
+      {
+       "id": 881058,
+       "name": "K.J. Osborn",
+       "pos": "WR",
+       "salary": 1500,
+       "team": "TEN"
+      },
+      {
+       "id": 1395319,
+       "name": "Elic Ayomanor",
+       "pos": "WR",
+       "salary": 1500,
+       "team": "TEN"
       },
       {
        "id": 946541,
        "name": "Luke Farrell",
        "pos": "TE",
-       "salary": 2400,
-       "team": "SF"
-      },
-      {
-       "id": 1313668,
-       "name": "Brashard Smith",
-       "pos": "RB",
-       "salary": 2100,
-       "team": "KC"
-      },
-      {
-       "id": 832220,
-       "name": "Justin Watson",
-       "pos": "WR",
-       "salary": 1800,
-       "team": "KC"
-      },
-      {
-       "id": 1405106,
-       "name": "Andrew Armstrong",
-       "pos": "WR",
        "salary": 1500,
-       "team": "KC"
-      },
-      {
-       "id": 757521,
-       "name": "KhaDarel Hodge",
-       "pos": "WR",
-       "salary": 1200,
        "team": "SF"
-      },
-      {
-       "id": 1125589,
-       "name": "Brayden Willis",
-       "pos": "TE",
-       "salary": 900,
-       "team": "SF"
-      },
-      {
-       "id": 1400657,
-       "name": "Jordan James",
-       "pos": "RB",
-       "salary": 600,
-       "team": "SF"
-      },
-      {
-       "id": 1377757,
-       "name": "Jaydn Ott",
-       "pos": "RB",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 1214132,
-       "name": "Nate Carter",
-       "pos": "RB",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 1130245,
-       "name": "Ben VanSumeren",
-       "pos": "RB",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 1110301,
-       "name": "Tyquan Thornton",
-       "pos": "WR",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 1403491,
-       "name": "Jalen Royals",
-       "pos": "WR",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 1288045,
-       "name": "Will Pauling",
-       "pos": "WR",
-       "salary": 300,
-       "team": "SF"
-      },
-      {
-       "id": 1390913,
-       "name": "Wesley Grimes",
-       "pos": "WR",
-       "salary": 300,
-       "team": "SF"
-      },
-      {
-       "id": 1172637,
-       "name": "Cameron Ross",
-       "pos": "WR",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 1379261,
-       "name": "Omari Evans",
-       "pos": "WR",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 1161416,
-       "name": "Ricky Pearsall",
-       "pos": "WR",
-       "salary": 300,
-       "team": "SF"
-      },
-      {
-       "id": 1213442,
-       "name": "Jimmy Holiday",
-       "pos": "WR",
-       "salary": 300,
-       "team": "KC"
       },
       {
        "id": 865801,
        "name": "Christian Kirk",
        "pos": "WR",
-       "salary": 300,
+       "salary": 1500,
        "team": "SF"
       },
       {
-       "id": 1339352,
-       "name": "Jeff Caldwell",
-       "pos": "WR",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 1068872,
-       "name": "Jake Tonges",
-       "pos": "TE",
-       "salary": 300,
-       "team": "SF"
-      },
-      {
-       "id": 1288387,
-       "name": "John Michael Gyllenborg",
-       "pos": "TE",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 472623,
-       "name": "James Winchester",
-       "pos": "TE",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 1287639,
-       "name": "Jake Briningstool",
-       "pos": "TE",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 1310628,
-       "name": "Khalil Dinkins",
-       "pos": "TE",
-       "salary": 300,
-       "team": "SF"
-      },
-      {
-       "id": 1108526,
-       "name": "Thomas Odukoya",
-       "pos": "TE",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 866149,
-       "name": "Josiah Deguara",
-       "pos": "TE",
-       "salary": 300,
-       "team": "SF"
-      },
-      {
-       "id": 1163272,
-       "name": "Jared Wiley",
-       "pos": "TE",
-       "salary": 300,
-       "team": "KC"
-      },
-      {
-       "id": 1126338,
-       "name": "Isaac Guerendo",
-       "pos": "RB",
-       "salary": 300,
-       "team": "SF"
-      },
-      {
-       "id": 1131017,
-       "name": "John FitzPatrick",
-       "pos": "TE",
-       "salary": 300,
-       "team": "KC"
-      }
-     ],
-     "slate": "KC @ SF, Sun Dec 27",
-     "teams": [
-      "KC",
-      "SF"
-     ]
-    },
-    {
-     "cap": 50000,
-     "count": 50,
-     "def": {
-      "DAL": 5400,
-      "JAX": 6300
-     },
-     "players": [
-      {
-       "id": 1062020,
-       "name": "CeeDee Lamb",
-       "pos": "WR",
-       "salary": 15900,
-       "team": "DAL"
-      },
-      {
-       "id": 591816,
-       "name": "Dak Prescott",
-       "pos": "QB",
-       "salary": 15600,
-       "team": "DAL"
-      },
-      {
-       "id": 1110711,
-       "name": "Trevor Lawrence",
-       "pos": "QB",
-       "salary": 14700,
-       "team": "JAX"
-      },
-      {
-       "id": 1172053,
-       "name": "George Pickens",
-       "pos": "WR",
-       "salary": 14400,
-       "team": "DAL"
-      },
-      {
-       "id": 1327169,
-       "name": "Bhayshul Tuten",
-       "pos": "RB",
-       "salary": 13500,
-       "team": "JAX"
-      },
-      {
-       "id": 1229074,
-       "name": "Parker Washington",
-       "pos": "WR",
-       "salary": 13200,
-       "team": "JAX"
-      },
-      {
-       "id": 1107881,
-       "name": "Javonte Williams",
-       "pos": "RB",
-       "salary": 12900,
-       "team": "DAL"
-      },
-      {
-       "id": 1333868,
-       "name": "Quinn Ewers",
-       "pos": "QB",
-       "salary": 12600,
-       "team": "JAX"
-      },
-      {
-       "id": 880151,
-       "name": "Jakobi Meyers",
-       "pos": "WR",
-       "salary": 11100,
-       "team": "JAX"
-      },
-      {
-       "id": 1168245,
-       "name": "Sam Howell",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "DAL"
-      },
-      {
-       "id": 910380,
-       "name": "Kyle Trask",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "DAL"
-      },
-      {
-       "id": 1125632,
-       "name": "Carter Bradley",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "JAX"
-      },
-      {
-       "id": 1325475,
-       "name": "Josh Cameron",
-       "pos": "WR",
-       "salary": 8700,
-       "team": "JAX"
-      },
-      {
-       "id": 1164940,
-       "name": "Brenton Strange",
-       "pos": "TE",
-       "salary": 7200,
-       "team": "JAX"
-      },
-      {
-       "id": 1393832,
-       "name": "Ryan Flournoy",
-       "pos": "WR",
-       "salary": 6600,
-       "team": "DAL"
-      },
-      {
-       "id": 976513,
-       "name": "J.K. Dobbins",
-       "pos": "RB",
-       "salary": 6000,
-       "team": "JAX"
-      },
-      {
-       "id": 1065361,
-       "name": "Jake Ferguson",
-       "pos": "TE",
-       "salary": 5700,
-       "team": "DAL"
-      },
-      {
-       "id": 1286064,
-       "name": "Brian Thomas Jr.",
-       "pos": "WR",
-       "salary": 5100,
-       "team": "JAX"
-      },
-      {
-       "id": 1113403,
-       "name": "Chris Rodriguez Jr.",
-       "pos": "RB",
-       "salary": 4800,
-       "team": "JAX"
-      },
-      {
-       "id": 1213867,
-       "name": "Kendre Miller",
-       "pos": "RB",
-       "salary": 4500,
-       "team": "DAL"
-      },
-      {
-       "id": 1108202,
-       "name": "Brevyn Spann-Ford",
-       "pos": "TE",
-       "salary": 4200,
-       "team": "DAL"
-      },
-      {
-       "id": 1168918,
-       "name": "Tyler Goodson",
-       "pos": "RB",
-       "salary": 3900,
-       "team": "DAL"
-      },
-      {
-       "id": 1128981,
-       "name": "Jashaun Corbin",
-       "pos": "RB",
-       "salary": 3600,
-       "team": "DAL"
-      },
-      {
-       "id": 1399275,
-       "name": "Travis Hunter",
-       "pos": "WR",
-       "salary": 3300,
-       "team": "JAX"
-      },
-      {
-       "id": 865958,
-       "name": "KaVontae Turpin",
-       "pos": "WR",
-       "salary": 3000,
-       "team": "DAL"
-      },
-      {
-       "id": 1214003,
-       "name": "Nate Boerkircher",
-       "pos": "TE",
-       "salary": 2400,
-       "team": "JAX"
-      },
-      {
-       "id": 590796,
-       "name": "Ameer Abdullah",
-       "pos": "RB",
-       "salary": 2100,
-       "team": "JAX"
-      },
-      {
-       "id": 1130242,
-       "name": "Luke Schoonmaker",
-       "pos": "TE",
-       "salary": 1800,
-       "team": "DAL"
-      },
-      {
-       "id": 1176782,
-       "name": "Jonathan Mingo",
+       "id": 1222835,
+       "name": "Jordan Watkins",
        "pos": "WR",
        "salary": 1500,
-       "team": "DAL"
+       "team": "SF"
       },
       {
-       "id": 1381092,
-       "name": "CJ Williams",
-       "pos": "WR",
-       "salary": 1200,
-       "team": "JAX"
-      },
-      {
-       "id": 1380368,
-       "name": "Tanner Koziol",
-       "pos": "TE",
-       "salary": 900,
-       "team": "JAX"
-      },
-      {
-       "id": 1130976,
-       "name": "Hunter Luepke",
-       "pos": "RB",
-       "salary": 600,
-       "team": "DAL"
-      },
-      {
-       "id": 975028,
-       "name": "Malik Davis",
-       "pos": "RB",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1214249,
-       "name": "Israel Abanikanda",
-       "pos": "RB",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1378840,
-       "name": "LeQuint Allen Jr.",
-       "pos": "RB",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1277947,
-       "name": "J'Mari Taylor",
-       "pos": "RB",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1389217,
-       "name": "Camden Brown",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1222614,
-       "name": "Anthony Smith",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1452585,
-       "name": "Michael Wortham",
-       "pos": "WR",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1379331,
-       "name": "Jordan Hudson",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1228631,
-       "name": "Trebor Pena",
-       "pos": "WR",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1056747,
-       "name": "Tim Jones",
-       "pos": "WR",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1056660,
-       "name": "Austin Trammell",
-       "pos": "WR",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1059585,
-       "name": "Princeton Fant",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1123712,
-       "name": "James Mitchell",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1059680,
-       "name": "Quintin Morris",
-       "pos": "TE",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1113381,
-       "name": "Brenden Bates",
-       "pos": "TE",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1323708,
-       "name": "Michael Trigg",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DAL"
-      }
-     ],
-     "slate": "DAL @ JAX, Sun Dec 27",
-     "teams": [
-      "DAL",
-      "JAX"
-     ]
-    },
-    {
-     "cap": 50000,
-     "count": 50,
-     "def": {
-      "DET": 6300,
-      "NYG": 4800
-     },
-     "players": [
-      {
-       "id": 1214154,
-       "name": "Jahmyr Gibbs",
-       "pos": "RB",
-       "salary": 19200,
-       "team": "DET"
-      },
-      {
-       "id": 1127106,
-       "name": "Amon-Ra St. Brown",
-       "pos": "WR",
-       "salary": 17100,
-       "team": "DET"
-      },
-      {
-       "id": 727837,
-       "name": "Jared Goff",
-       "pos": "QB",
-       "salary": 15600,
-       "team": "DET"
-      },
-      {
-       "id": 1286059,
-       "name": "Malik Nabers",
-       "pos": "WR",
-       "salary": 14700,
-       "team": "NYG"
-      },
-      {
-       "id": 1175184,
-       "name": "Jameson Williams",
-       "pos": "WR",
-       "salary": 14100,
-       "team": "DET"
-      },
-      {
-       "id": 1287599,
-       "name": "J.J. McCarthy",
-       "pos": "QB",
-       "salary": 13500,
-       "team": "NYG"
-      },
-      {
-       "id": 1125111,
-       "name": "Isaiah Likely",
-       "pos": "TE",
-       "salary": 13200,
-       "team": "NYG"
-      },
-      {
-       "id": 1280316,
-       "name": "Cam Skattebo",
-       "pos": "RB",
-       "salary": 12600,
-       "team": "NYG"
-      },
-      {
-       "id": 691536,
-       "name": "Jameis Winston",
-       "pos": "QB",
-       "salary": 12000,
-       "team": "NYG"
-      },
-      {
-       "id": 1168926,
-       "name": "Sam LaPorta",
-       "pos": "TE",
-       "salary": 10200,
-       "team": "DET"
-      },
-      {
-       "id": 1286260,
-       "name": "Jaxson Dart",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "NYG"
-      },
-      {
-       "id": 1049254,
-       "name": "Jake Haener",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "NYG"
-      },
-      {
-       "id": 1286214,
-       "name": "Luke Altmyer",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "DET"
-      },
-      {
-       "id": 741262,
-       "name": "Joshua Dobbs",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "DET"
-      },
-      {
-       "id": 1109708,
-       "name": "Tyrone Tracy Jr.",
-       "pos": "RB",
-       "salary": 8100,
-       "team": "NYG"
-      },
-      {
-       "id": 1319589,
-       "name": "Malachi Fields",
-       "pos": "WR",
-       "salary": 7200,
-       "team": "NYG"
-      },
-      {
-       "id": 1441362,
-       "name": "Isaac TeSlaa",
-       "pos": "WR",
-       "salary": 6600,
-       "team": "DET"
-      },
-      {
-       "id": 1106832,
-       "name": "Isiah Pacheco",
-       "pos": "RB",
-       "salary": 5700,
-       "team": "DET"
-      },
-      {
-       "id": 1381164,
-       "name": "Sione Vaki",
-       "pos": "RB",
-       "salary": 5100,
-       "team": "DET"
-      },
-      {
-       "id": 1232892,
-       "name": "Jalin Hyatt",
-       "pos": "WR",
-       "salary": 4500,
-       "team": "NYG"
-      },
-      {
-       "id": 916466,
-       "name": "Devin Singletary",
-       "pos": "RB",
-       "salary": 4200,
-       "team": "NYG"
-      },
-      {
-       "id": 1131457,
-       "name": "Jacob Saylors",
-       "pos": "RB",
-       "salary": 3600,
-       "team": "DET"
-      },
-      {
-       "id": 912027,
-       "name": "Darnell Mooney",
-       "pos": "WR",
-       "salary": 3300,
-       "team": "NYG"
-      },
-      {
-       "id": 1065052,
-       "name": "Tay Martin",
-       "pos": "WR",
-       "salary": 3000,
-       "team": "DET"
-      },
-      {
-       "id": 912061,
-       "name": "Cedrick Wilson Jr.",
-       "pos": "WR",
-       "salary": 2700,
-       "team": "DET"
-      },
-      {
-       "id": 1214414,
-       "name": "Theo Johnson",
-       "pos": "TE",
-       "salary": 2400,
-       "team": "NYG"
-      },
-      {
-       "id": 978120,
-       "name": "Brock Wright",
-       "pos": "TE",
-       "salary": 2100,
-       "team": "DET"
-      },
-      {
-       "id": 861278,
-       "name": "Tyler Conklin",
-       "pos": "TE",
-       "salary": 1800,
-       "team": "DET"
-      },
-      {
-       "id": 1177970,
-       "name": "Xavier Gipson",
+       "id": 1215102,
+       "name": "Chimere Dike",
        "pos": "WR",
        "salary": 1500,
-       "team": "NYG"
+       "team": "TEN"
       },
       {
-       "id": 1286480,
-       "name": "Dominic Lovett",
-       "pos": "WR",
-       "salary": 1200,
-       "team": "DET"
-      },
-      {
-       "id": 563293,
-       "name": "Chris Manhertz",
-       "pos": "TE",
-       "salary": 900,
-       "team": "NYG"
-      },
-      {
-       "id": 658389,
-       "name": "Patrick Ricard",
+       "id": 1400657,
+       "name": "Jordan James",
        "pos": "RB",
-       "salary": 600,
-       "team": "NYG"
-      },
-      {
-       "id": 1287641,
-       "name": "Phil Mafah",
-       "pos": "RB",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1232898,
-       "name": "Jabari Small",
-       "pos": "RB",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 1665835,
-       "name": "Grant Finley",
-       "pos": "RB",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 820866,
-       "name": "Braxton Berrios",
-       "pos": "WR",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1168410,
-       "name": "Gunner Olszewski",
-       "pos": "WR",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1062765,
-       "name": "Calvin Austin III",
-       "pos": "WR",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 837087,
-       "name": "Tom Kennedy",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 1222139,
-       "name": "Dontae Fleming",
-       "pos": "WR",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 881670,
-       "name": "Lucky Jackson",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 1180329,
-       "name": "Dalen Cambre",
-       "pos": "WR",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1378910,
-       "name": "Kendrick Law",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 1287655,
-       "name": "Thomas Fidone II",
-       "pos": "TE",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1173254,
-       "name": "Thomas Gordon",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 1285915,
-       "name": "Jackson Meeks",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 1247543,
-       "name": "Ben Mann",
-       "pos": "TE",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1399934,
-       "name": "Miles Kitselman",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DET"
-      }
-     ],
-     "slate": "DET @ NYG, Mon Dec 28",
-     "teams": [
-      "DET",
-      "NYG"
-     ]
-    },
-    {
-     "cap": 50000,
-     "count": 50,
-     "def": {
-      "DAL": 5400,
-      "JAX": 6300
-     },
-     "players": [
-      {
-       "id": 1062020,
-       "name": "CeeDee Lamb",
-       "pos": "WR",
-       "salary": 15900,
-       "team": "DAL"
-      },
-      {
-       "id": 591816,
-       "name": "Dak Prescott",
-       "pos": "QB",
-       "salary": 15600,
-       "team": "DAL"
-      },
-      {
-       "id": 1110711,
-       "name": "Trevor Lawrence",
-       "pos": "QB",
-       "salary": 14700,
-       "team": "JAX"
-      },
-      {
-       "id": 1172053,
-       "name": "George Pickens",
-       "pos": "WR",
-       "salary": 14400,
-       "team": "DAL"
-      },
-      {
-       "id": 1327169,
-       "name": "Bhayshul Tuten",
-       "pos": "RB",
-       "salary": 13500,
-       "team": "JAX"
-      },
-      {
-       "id": 1229074,
-       "name": "Parker Washington",
-       "pos": "WR",
-       "salary": 13200,
-       "team": "JAX"
-      },
-      {
-       "id": 1107881,
-       "name": "Javonte Williams",
-       "pos": "RB",
-       "salary": 12900,
-       "team": "DAL"
-      },
-      {
-       "id": 1333868,
-       "name": "Quinn Ewers",
-       "pos": "QB",
-       "salary": 12600,
-       "team": "JAX"
-      },
-      {
-       "id": 880151,
-       "name": "Jakobi Meyers",
-       "pos": "WR",
-       "salary": 11100,
-       "team": "JAX"
-      },
-      {
-       "id": 910380,
-       "name": "Kyle Trask",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "DAL"
-      },
-      {
-       "id": 1168245,
-       "name": "Sam Howell",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "DAL"
-      },
-      {
-       "id": 1125632,
-       "name": "Carter Bradley",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "JAX"
-      },
-      {
-       "id": 1325475,
-       "name": "Josh Cameron",
-       "pos": "WR",
-       "salary": 8700,
-       "team": "JAX"
-      },
-      {
-       "id": 1164940,
-       "name": "Brenton Strange",
-       "pos": "TE",
-       "salary": 7200,
-       "team": "JAX"
-      },
-      {
-       "id": 1393832,
-       "name": "Ryan Flournoy",
-       "pos": "WR",
-       "salary": 6600,
-       "team": "DAL"
-      },
-      {
-       "id": 976513,
-       "name": "J.K. Dobbins",
-       "pos": "RB",
-       "salary": 6000,
-       "team": "JAX"
-      },
-      {
-       "id": 1065361,
-       "name": "Jake Ferguson",
-       "pos": "TE",
-       "salary": 5700,
-       "team": "DAL"
-      },
-      {
-       "id": 1286064,
-       "name": "Brian Thomas Jr.",
-       "pos": "WR",
-       "salary": 5100,
-       "team": "JAX"
-      },
-      {
-       "id": 1113403,
-       "name": "Chris Rodriguez Jr.",
-       "pos": "RB",
-       "salary": 4800,
-       "team": "JAX"
-      },
-      {
-       "id": 1213867,
-       "name": "Kendre Miller",
-       "pos": "RB",
-       "salary": 4500,
-       "team": "DAL"
-      },
-      {
-       "id": 1108202,
-       "name": "Brevyn Spann-Ford",
-       "pos": "TE",
-       "salary": 4200,
-       "team": "DAL"
-      },
-      {
-       "id": 1168918,
-       "name": "Tyler Goodson",
-       "pos": "RB",
-       "salary": 3900,
-       "team": "DAL"
-      },
-      {
-       "id": 1128981,
-       "name": "Jashaun Corbin",
-       "pos": "RB",
-       "salary": 3600,
-       "team": "DAL"
-      },
-      {
-       "id": 1399275,
-       "name": "Travis Hunter",
-       "pos": "WR",
-       "salary": 3300,
-       "team": "JAX"
-      },
-      {
-       "id": 865958,
-       "name": "KaVontae Turpin",
-       "pos": "WR",
-       "salary": 3000,
-       "team": "DAL"
-      },
-      {
-       "id": 1214003,
-       "name": "Nate Boerkircher",
-       "pos": "TE",
-       "salary": 2400,
-       "team": "JAX"
-      },
-      {
-       "id": 590796,
-       "name": "Ameer Abdullah",
-       "pos": "RB",
-       "salary": 2100,
-       "team": "JAX"
-      },
-      {
-       "id": 1130242,
-       "name": "Luke Schoonmaker",
-       "pos": "TE",
-       "salary": 1800,
-       "team": "DAL"
-      },
-      {
-       "id": 1176782,
-       "name": "Jonathan Mingo",
-       "pos": "WR",
        "salary": 1500,
-       "team": "DAL"
-      },
-      {
-       "id": 1381092,
-       "name": "CJ Williams",
-       "pos": "WR",
-       "salary": 1200,
-       "team": "JAX"
-      },
-      {
-       "id": 1380368,
-       "name": "Tanner Koziol",
-       "pos": "TE",
-       "salary": 900,
-       "team": "JAX"
-      },
-      {
-       "id": 1130976,
-       "name": "Hunter Luepke",
-       "pos": "RB",
-       "salary": 600,
-       "team": "DAL"
-      },
-      {
-       "id": 1214249,
-       "name": "Israel Abanikanda",
-       "pos": "RB",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1059585,
-       "name": "Princeton Fant",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1123712,
-       "name": "James Mitchell",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1323708,
-       "name": "Michael Trigg",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1113381,
-       "name": "Brenden Bates",
-       "pos": "TE",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1222614,
-       "name": "Anthony Smith",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 975028,
-       "name": "Malik Davis",
-       "pos": "RB",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1059680,
-       "name": "Quintin Morris",
-       "pos": "TE",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1056660,
-       "name": "Austin Trammell",
-       "pos": "WR",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1452585,
-       "name": "Michael Wortham",
-       "pos": "WR",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1379331,
-       "name": "Jordan Hudson",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1378840,
-       "name": "LeQuint Allen Jr.",
-       "pos": "RB",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1056747,
-       "name": "Tim Jones",
-       "pos": "WR",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1228631,
-       "name": "Trebor Pena",
-       "pos": "WR",
-       "salary": 300,
-       "team": "JAX"
-      },
-      {
-       "id": 1389217,
-       "name": "Camden Brown",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DAL"
-      },
-      {
-       "id": 1277947,
-       "name": "J'Mari Taylor",
-       "pos": "RB",
-       "salary": 300,
-       "team": "JAX"
+       "team": "SF"
       }
      ],
-     "slate": "DAL @ JAX, Sun Dec 27",
+     "slate": "SF @ TEN, Tue Dec 29",
      "teams": [
-      "DAL",
-      "JAX"
-     ]
-    },
-    {
-     "cap": 50000,
-     "count": 50,
-     "def": {
-      "DET": 6300,
-      "NYG": 4800
-     },
-     "players": [
-      {
-       "id": 1214154,
-       "name": "Jahmyr Gibbs",
-       "pos": "RB",
-       "salary": 19200,
-       "team": "DET"
-      },
-      {
-       "id": 1127106,
-       "name": "Amon-Ra St. Brown",
-       "pos": "WR",
-       "salary": 17100,
-       "team": "DET"
-      },
-      {
-       "id": 727837,
-       "name": "Jared Goff",
-       "pos": "QB",
-       "salary": 15600,
-       "team": "DET"
-      },
-      {
-       "id": 1286059,
-       "name": "Malik Nabers",
-       "pos": "WR",
-       "salary": 14700,
-       "team": "NYG"
-      },
-      {
-       "id": 1175184,
-       "name": "Jameson Williams",
-       "pos": "WR",
-       "salary": 14100,
-       "team": "DET"
-      },
-      {
-       "id": 1287599,
-       "name": "J.J. McCarthy",
-       "pos": "QB",
-       "salary": 13500,
-       "team": "NYG"
-      },
-      {
-       "id": 1125111,
-       "name": "Isaiah Likely",
-       "pos": "TE",
-       "salary": 13200,
-       "team": "NYG"
-      },
-      {
-       "id": 1280316,
-       "name": "Cam Skattebo",
-       "pos": "RB",
-       "salary": 12600,
-       "team": "NYG"
-      },
-      {
-       "id": 691536,
-       "name": "Jameis Winston",
-       "pos": "QB",
-       "salary": 12000,
-       "team": "NYG"
-      },
-      {
-       "id": 1168926,
-       "name": "Sam LaPorta",
-       "pos": "TE",
-       "salary": 10200,
-       "team": "DET"
-      },
-      {
-       "id": 1049254,
-       "name": "Jake Haener",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "NYG"
-      },
-      {
-       "id": 1286214,
-       "name": "Luke Altmyer",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "DET"
-      },
-      {
-       "id": 741262,
-       "name": "Joshua Dobbs",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "DET"
-      },
-      {
-       "id": 1286260,
-       "name": "Jaxson Dart",
-       "pos": "QB",
-       "salary": 9000,
-       "team": "NYG"
-      },
-      {
-       "id": 1109708,
-       "name": "Tyrone Tracy Jr.",
-       "pos": "RB",
-       "salary": 8100,
-       "team": "NYG"
-      },
-      {
-       "id": 1319589,
-       "name": "Malachi Fields",
-       "pos": "WR",
-       "salary": 7200,
-       "team": "NYG"
-      },
-      {
-       "id": 1441362,
-       "name": "Isaac TeSlaa",
-       "pos": "WR",
-       "salary": 6600,
-       "team": "DET"
-      },
-      {
-       "id": 1106832,
-       "name": "Isiah Pacheco",
-       "pos": "RB",
-       "salary": 5700,
-       "team": "DET"
-      },
-      {
-       "id": 1381164,
-       "name": "Sione Vaki",
-       "pos": "RB",
-       "salary": 5100,
-       "team": "DET"
-      },
-      {
-       "id": 1232892,
-       "name": "Jalin Hyatt",
-       "pos": "WR",
-       "salary": 4500,
-       "team": "NYG"
-      },
-      {
-       "id": 916466,
-       "name": "Devin Singletary",
-       "pos": "RB",
-       "salary": 4200,
-       "team": "NYG"
-      },
-      {
-       "id": 1131457,
-       "name": "Jacob Saylors",
-       "pos": "RB",
-       "salary": 3600,
-       "team": "DET"
-      },
-      {
-       "id": 912027,
-       "name": "Darnell Mooney",
-       "pos": "WR",
-       "salary": 3300,
-       "team": "NYG"
-      },
-      {
-       "id": 1065052,
-       "name": "Tay Martin",
-       "pos": "WR",
-       "salary": 3000,
-       "team": "DET"
-      },
-      {
-       "id": 912061,
-       "name": "Cedrick Wilson Jr.",
-       "pos": "WR",
-       "salary": 2700,
-       "team": "DET"
-      },
-      {
-       "id": 1214414,
-       "name": "Theo Johnson",
-       "pos": "TE",
-       "salary": 2400,
-       "team": "NYG"
-      },
-      {
-       "id": 978120,
-       "name": "Brock Wright",
-       "pos": "TE",
-       "salary": 2100,
-       "team": "DET"
-      },
-      {
-       "id": 861278,
-       "name": "Tyler Conklin",
-       "pos": "TE",
-       "salary": 1800,
-       "team": "DET"
-      },
-      {
-       "id": 1177970,
-       "name": "Xavier Gipson",
-       "pos": "WR",
-       "salary": 1500,
-       "team": "NYG"
-      },
-      {
-       "id": 1286480,
-       "name": "Dominic Lovett",
-       "pos": "WR",
-       "salary": 1200,
-       "team": "DET"
-      },
-      {
-       "id": 563293,
-       "name": "Chris Manhertz",
-       "pos": "TE",
-       "salary": 900,
-       "team": "NYG"
-      },
-      {
-       "id": 658389,
-       "name": "Patrick Ricard",
-       "pos": "RB",
-       "salary": 600,
-       "team": "NYG"
-      },
-      {
-       "id": 1287655,
-       "name": "Thomas Fidone II",
-       "pos": "TE",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 881670,
-       "name": "Lucky Jackson",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 1665835,
-       "name": "Grant Finley",
-       "pos": "RB",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1180329,
-       "name": "Dalen Cambre",
-       "pos": "WR",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 820866,
-       "name": "Braxton Berrios",
-       "pos": "WR",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1378910,
-       "name": "Kendrick Law",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 1247543,
-       "name": "Ben Mann",
-       "pos": "TE",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1287641,
-       "name": "Phil Mafah",
-       "pos": "RB",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1168410,
-       "name": "Gunner Olszewski",
-       "pos": "WR",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1222139,
-       "name": "Dontae Fleming",
-       "pos": "WR",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1173254,
-       "name": "Thomas Gordon",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 1399934,
-       "name": "Miles Kitselman",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 837087,
-       "name": "Tom Kennedy",
-       "pos": "WR",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 1285915,
-       "name": "Jackson Meeks",
-       "pos": "TE",
-       "salary": 300,
-       "team": "DET"
-      },
-      {
-       "id": 1062765,
-       "name": "Calvin Austin III",
-       "pos": "WR",
-       "salary": 300,
-       "team": "NYG"
-      },
-      {
-       "id": 1232898,
-       "name": "Jabari Small",
-       "pos": "RB",
-       "salary": 300,
-       "team": "DET"
-      }
-     ],
-     "slate": "DET @ NYG, Mon Dec 28",
-     "teams": [
-      "DET",
-      "NYG"
+      "SF",
+      "TEN"
      ]
     }
    ],
-   "slate": "2-game DraftKings slate, Sun Dec 27",
-   "slateId": 158536
+   "slate": "2-game DraftKings slate, Mon Dec 28",
+   "slateId": 158589
   },
   "fd": {
    "book": "FanDuel",
