@@ -1,6 +1,6 @@
 {
  "curWeight": 1.0,
- "generated": "2026-12-22T18:29:21+00:00",
+ "generated": "2026-12-29T19:22:26+00:00",
  "note": "Offensive, defensive and dropback EPA per play from nflverse play-by-play. 100% of this rating is 2026 football, the rest 2025. Def EPA is EPA allowed, so a good defense is negative.",
  "season": 2026,
  "seasonsUsed": [
@@ -9,229 +9,229 @@
  ],
  "teams": {
   "ARI": {
-   "defEpa": 0.0964,
-   "offEpa": -0.0617,
-   "passEpa": -0.0724,
-   "plays": 884,
+   "defEpa": 0.1054,
+   "offEpa": -0.0748,
+   "passEpa": -0.095,
+   "plays": 946,
    "source": "blend"
   },
   "ATL": {
-   "defEpa": 0.0376,
-   "offEpa": -0.0695,
-   "passEpa": -0.1329,
-   "plays": 840,
-   "source": "blend"
-  },
-  "BAL": {
-   "defEpa": 0.0198,
-   "offEpa": -0.0108,
-   "passEpa": -0.0078,
-   "plays": 827,
-   "source": "blend"
-  },
-  "BUF": {
-   "defEpa": 0.0195,
-   "offEpa": 0.1256,
-   "passEpa": 0.1431,
-   "plays": 876,
-   "source": "blend"
-  },
-  "CAR": {
-   "defEpa": 0.0413,
-   "offEpa": 0.101,
-   "passEpa": 0.1055,
-   "plays": 905,
-   "source": "blend"
-  },
-  "CHI": {
-   "defEpa": -0.0209,
-   "offEpa": 0.053,
-   "passEpa": 0.0668,
-   "plays": 931,
-   "source": "blend"
-  },
-  "CIN": {
-   "defEpa": 0.0346,
-   "offEpa": 0.0965,
-   "passEpa": 0.1688,
-   "plays": 849,
-   "source": "blend"
-  },
-  "CLE": {
-   "defEpa": -0.0097,
-   "offEpa": -0.0219,
-   "passEpa": 0.0103,
-   "plays": 854,
-   "source": "blend"
-  },
-  "DAL": {
-   "defEpa": 0.1244,
-   "offEpa": 0.1151,
-   "passEpa": 0.1472,
-   "plays": 901,
-   "source": "blend"
-  },
-  "DEN": {
-   "defEpa": -0.0145,
-   "offEpa": 0.0082,
-   "passEpa": 0.0295,
-   "plays": 842,
-   "source": "blend"
-  },
-  "DET": {
-   "defEpa": 0.0359,
-   "offEpa": 0.1216,
-   "passEpa": 0.1882,
+   "defEpa": 0.0457,
+   "offEpa": -0.0789,
+   "passEpa": -0.1402,
    "plays": 885,
    "source": "blend"
   },
+  "BAL": {
+   "defEpa": 0.0102,
+   "offEpa": -0.0239,
+   "passEpa": -0.0168,
+   "plays": 903,
+   "source": "blend"
+  },
+  "BUF": {
+   "defEpa": 0.0202,
+   "offEpa": 0.1269,
+   "passEpa": 0.1483,
+   "plays": 940,
+   "source": "blend"
+  },
+  "CAR": {
+   "defEpa": 0.0148,
+   "offEpa": 0.0807,
+   "passEpa": 0.0932,
+   "plays": 980,
+   "source": "blend"
+  },
+  "CHI": {
+   "defEpa": -0.0183,
+   "offEpa": 0.0487,
+   "passEpa": 0.0553,
+   "plays": 997,
+   "source": "blend"
+  },
+  "CIN": {
+   "defEpa": 0.0258,
+   "offEpa": 0.1,
+   "passEpa": 0.1717,
+   "plays": 906,
+   "source": "blend"
+  },
+  "CLE": {
+   "defEpa": -0.0225,
+   "offEpa": -0.0289,
+   "passEpa": -0.002,
+   "plays": 920,
+   "source": "blend"
+  },
+  "DAL": {
+   "defEpa": 0.1233,
+   "offEpa": 0.1057,
+   "passEpa": 0.1362,
+   "plays": 965,
+   "source": "blend"
+  },
+  "DEN": {
+   "defEpa": -0.0039,
+   "offEpa": 0.0097,
+   "passEpa": 0.0301,
+   "plays": 909,
+   "source": "blend"
+  },
+  "DET": {
+   "defEpa": 0.0232,
+   "offEpa": 0.1094,
+   "passEpa": 0.1798,
+   "plays": 950,
+   "source": "blend"
+  },
   "GB": {
-   "defEpa": -0.015,
-   "offEpa": 0.0443,
-   "passEpa": 0.1217,
-   "plays": 841,
+   "defEpa": -0.0148,
+   "offEpa": 0.0426,
+   "passEpa": 0.1224,
+   "plays": 898,
    "source": "blend"
   },
   "HOU": {
-   "defEpa": -0.0076,
-   "offEpa": 0.0156,
-   "passEpa": 0.0746,
-   "plays": 886,
+   "defEpa": -0.0226,
+   "offEpa": 0.0102,
+   "passEpa": 0.0685,
+   "plays": 951,
    "source": "blend"
   },
   "IND": {
-   "defEpa": 0.0259,
-   "offEpa": -0.0831,
-   "passEpa": -0.1717,
-   "plays": 871,
+   "defEpa": 0.0341,
+   "offEpa": -0.0837,
+   "passEpa": -0.1776,
+   "plays": 935,
    "source": "blend"
   },
   "JAX": {
-   "defEpa": -0.1137,
-   "offEpa": 0.0599,
-   "passEpa": 0.0979,
-   "plays": 850,
+   "defEpa": -0.1074,
+   "offEpa": 0.063,
+   "passEpa": 0.0863,
+   "plays": 909,
    "source": "blend"
   },
   "KC": {
-   "defEpa": -0.0728,
-   "offEpa": 0.1,
-   "passEpa": 0.123,
-   "plays": 857,
+   "defEpa": -0.0858,
+   "offEpa": 0.0909,
+   "passEpa": 0.1097,
+   "plays": 921,
    "source": "blend"
   },
   "LA": {
-   "defEpa": -0.0466,
-   "offEpa": 0.0631,
-   "passEpa": 0.0597,
-   "plays": 907,
+   "defEpa": -0.0408,
+   "offEpa": 0.0536,
+   "passEpa": 0.0438,
+   "plays": 965,
    "source": "blend"
   },
   "LAC": {
-   "defEpa": 0.0518,
-   "offEpa": -0.1177,
-   "passEpa": -0.1461,
-   "plays": 847,
+   "defEpa": 0.0398,
+   "offEpa": -0.1074,
+   "passEpa": -0.1324,
+   "plays": 911,
    "source": "blend"
   },
   "LV": {
-   "defEpa": 0.1061,
-   "offEpa": -0.0094,
-   "passEpa": 0.0598,
-   "plays": 865,
+   "defEpa": 0.0893,
+   "offEpa": -0.0077,
+   "passEpa": 0.0592,
+   "plays": 932,
    "source": "blend"
   },
   "MIA": {
-   "defEpa": 0.0853,
-   "offEpa": -0.0938,
-   "passEpa": -0.1345,
-   "plays": 792,
-   "source": "blend"
-  },
-  "MIN": {
-   "defEpa": -0.072,
-   "offEpa": -0.0628,
-   "passEpa": -0.0678,
-   "plays": 833,
-   "source": "blend"
-  },
-  "NE": {
-   "defEpa": 0.0075,
-   "offEpa": 0.0149,
-   "passEpa": 0.04,
-   "plays": 843,
-   "source": "blend"
-  },
-  "NO": {
-   "defEpa": 0.0432,
-   "offEpa": -0.0315,
-   "passEpa": -0.0131,
-   "plays": 919,
-   "source": "blend"
-  },
-  "NYG": {
-   "defEpa": 0.0221,
-   "offEpa": 0.0142,
-   "passEpa": 0.0355,
-   "plays": 864,
-   "source": "blend"
-  },
-  "NYJ": {
-   "defEpa": 0.0266,
-   "offEpa": 0.0028,
-   "passEpa": 0.0463,
-   "plays": 839,
-   "source": "blend"
-  },
-  "PHI": {
-   "defEpa": 0.081,
-   "offEpa": -0.0852,
-   "passEpa": -0.1025,
-   "plays": 802,
-   "source": "blend"
-  },
-  "PIT": {
-   "defEpa": -0.0552,
-   "offEpa": -0.0472,
-   "passEpa": -0.07,
+   "defEpa": 0.0812,
+   "offEpa": -0.0966,
+   "passEpa": -0.1368,
    "plays": 852,
    "source": "blend"
   },
+  "MIN": {
+   "defEpa": -0.061,
+   "offEpa": -0.0639,
+   "passEpa": -0.0735,
+   "plays": 897,
+   "source": "blend"
+  },
+  "NE": {
+   "defEpa": 0.0238,
+   "offEpa": 0.0021,
+   "passEpa": 0.0196,
+   "plays": 877,
+   "source": "blend"
+  },
+  "NO": {
+   "defEpa": 0.023,
+   "offEpa": -0.0151,
+   "passEpa": 0.0039,
+   "plays": 981,
+   "source": "blend"
+  },
+  "NYG": {
+   "defEpa": 0.0165,
+   "offEpa": 0.0021,
+   "passEpa": 0.0244,
+   "plays": 918,
+   "source": "blend"
+  },
+  "NYJ": {
+   "defEpa": 0.0137,
+   "offEpa": 0.0198,
+   "passEpa": 0.0749,
+   "plays": 914,
+   "source": "blend"
+  },
+  "PHI": {
+   "defEpa": 0.0716,
+   "offEpa": -0.0961,
+   "passEpa": -0.118,
+   "plays": 859,
+   "source": "blend"
+  },
+  "PIT": {
+   "defEpa": -0.0641,
+   "offEpa": -0.0694,
+   "passEpa": -0.0998,
+   "plays": 910,
+   "source": "blend"
+  },
   "SEA": {
-   "defEpa": -0.0737,
-   "offEpa": 0.0264,
-   "passEpa": 0.1002,
-   "plays": 836,
+   "defEpa": -0.0751,
+   "offEpa": 0.0271,
+   "passEpa": 0.1015,
+   "plays": 896,
    "source": "blend"
   },
   "SF": {
-   "defEpa": -0.0405,
-   "offEpa": 0.1873,
-   "passEpa": 0.2826,
-   "plays": 832,
+   "defEpa": -0.0399,
+   "offEpa": 0.1584,
+   "passEpa": 0.2371,
+   "plays": 884,
    "source": "blend"
   },
   "TB": {
-   "defEpa": -0.0406,
-   "offEpa": -0.043,
-   "passEpa": -0.1271,
-   "plays": 889,
+   "defEpa": -0.052,
+   "offEpa": -0.0293,
+   "passEpa": -0.0973,
+   "plays": 957,
    "source": "blend"
   },
   "TEN": {
-   "defEpa": 0.1058,
-   "offEpa": -0.0121,
-   "passEpa": -0.0312,
-   "plays": 843,
+   "defEpa": 0.0994,
+   "offEpa": -0.0212,
+   "passEpa": -0.0403,
+   "plays": 904,
    "source": "blend"
   },
   "WAS": {
-   "defEpa": 0.0181,
-   "offEpa": 0.0008,
-   "passEpa": -0.0249,
-   "plays": 832,
+   "defEpa": 0.0118,
+   "offEpa": 0.0072,
+   "passEpa": -0.0142,
+   "plays": 886,
    "source": "blend"
   }
  },
- "throughWeek": 15
+ "throughWeek": 16
 }
